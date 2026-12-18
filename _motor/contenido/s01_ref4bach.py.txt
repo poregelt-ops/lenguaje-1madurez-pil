@@ -1,0 +1,159 @@
+UNIDAD1 = 'Fundamentos de la lingüística, el signo y la evolución del español'
+COMP1 = 'Utiliza los conocimientos lingüísticos para lograr una comunicación adecuada.'
+IND11 = 'Identifica el lenguaje como un sistema de comunicación.'
+
+SEMANA = {
+ 'num': '01', 'unidad': 'I',
+ 'unidadNombre': UNIDAD1,
+ 'indicadorCorto': 'Indicador 1.1',
+ 'competencia': {'n': 'Competencia 1 · CNB', 't': COMP1},
+ 'indicador': {'n': 'Indicador de logro 1.1', 't': IND11},
+ 'seccion': {
+   'unidadCorta': 'Fundamentos de la lingüística',
+   'titulo': 'El lenguaje como sistema de comunicación',
+   'sub': 'Hablamos, escribimos, gesticulamos y enviamos emojis todos los días, pero ¿qué pasa cuando el mensaje no llega como lo pensamos? Descubre los tipos de lenguaje y los elementos que hacen posible, o imposible, entendernos.',
+   'contenidos': 'Competencia 1 · Indicador 1.1. 1.1.1 Tipos de lenguaje: verbal y no verbal; auditivo, visual y gestual. 1.1.2 Elementos del proceso comunicativo: emisor, receptor, código, canal, referente, mensaje y contexto, en entornos sincrónicos y asincrónicos.',
+   'sincronica': 'Clase inaugural en vivo: diagnóstico lingüístico y análisis de fallas comunicativas en entornos digitales (ruido semántico y técnico).',
+   'evaluacion': 'Actividad práctica 1 (10 pts): mapa de la comunicación y análisis de cinco situaciones cotidianas, identificando elementos y tipos de lenguaje, en la guía interactiva.',
+ },
+
+ 'video': {
+  'titulo': 'Cuando el mensaje no llega',
+  'escenas': [
+   {'tipo': 'portada', 'titulo': 'Semana 1 · Cápsula audiovisual', 'sub': '¿Qué es comunicarse?',
+    'l1': 'Lenguaje y', 'l2': 'comunicación', 'tag': 'Tipos de lenguaje y elementos del proceso comunicativo', 'emo': '💬', 'bolas': 7,
+    'voz': 'Mandas un mensaje y la otra persona entiende algo distinto. A todos nos ha pasado. En esta cápsula vas a descubrir qué elementos intervienen cuando nos comunicamos y por qué a veces fallan.'},
+   {'tipo': 'tarjetas', 'titulo': 'Muchos lenguajes a la vez', 'sub': 'Nos comunicamos con más que palabras.',
+    'cards': [['🗣️', 'Verbal', 'Palabras habladas', 'o escritas'], ['🤝', 'No verbal', 'Gestos, postura', 'y mirada'], ['🖼️', 'Visual y auditivo', 'Imágenes, emojis,', 'tono y música']],
+    'voz': 'El lenguaje verbal usa palabras, habladas o escritas. El no verbal incluye gestos, postura y mirada. Y también comunicamos con lenguaje visual, como imágenes y emojis, y con lenguaje auditivo, como el tono de voz o una melodía. En una videollamada se combinan todos.'},
+   {'tipo': 'tarjetas', 'titulo': 'Los elementos de la comunicación', 'sub': 'Seis piezas que tienen que encajar.',
+    'cards': [['🙋', 'Emisor', 'Quien envía', 'el mensaje'], ['👂', 'Receptor', 'Quien lo recibe', 'e interpreta'], ['🔤', 'Código', 'Signos que ambos', 'comparten']],
+    'voz': 'El emisor es quien envía el mensaje. El receptor es quien lo recibe y lo interpreta. Y el código es el conjunto de signos que ambos comparten, como el español, una señal o un emoji.'},
+   {'tipo': 'tarjetas', 'titulo': 'Canal, referente y contexto', 'sub': 'Lo que rodea al mensaje también cuenta.',
+    'cards': [['📡', 'Canal', 'Medio por el que', 'viaja el mensaje'], ['🎯', 'Referente', 'De qué se', 'está hablando'], ['🌐', 'Contexto', 'Situación en la', 'que ocurre']],
+    'voz': 'El canal es el medio por el que viaja el mensaje: el aire, una llamada, un chat. El referente es aquello de lo que se habla. Y el contexto es la situación en que ocurre la comunicación. Si algo interfiere, se produce ruido: un micrófono apagado o una palabra que el otro no conoce.'},
+   {'tipo': 'mito', 'n': 1, 'titulo': 'Mito · Comunicar es solo hablar', 'sub': 'Hablar no garantiza que nos entiendan.', 'emo': '🗨️',
+    'mito': ['Si hablo claro,', 'siempre me entienden.'],
+    'evid': [['🔇', 'El ruido puede cortar el mensaje:', 'mala conexión o un micrófono apagado.'], ['🔄', 'El receptor interpreta con su propio código', 'y su contexto.']],
+    'voz': 'Un mito común es que si hablas claro siempre te entienden. Falso. El ruido puede cortar el mensaje, y el receptor lo interpreta con su propio código y su propio contexto. Por eso conviene confirmar que lo recibido sea lo enviado.'},
+   {'tipo': 'cierre', 'titulo': 'Tu ruta de la semana', 'sub': 'Ahora te toca aplicarla.',
+    'ruta': [['📄', 'Lectura: el mensaje de Valeria'], ['💻', 'Guía: mapa de la comunicación'], ['💬', 'Foro: una falla comunicativa']],
+    'frase': 'Comunicar es lograr que el mensaje llegue', 'emo': '💬',
+    'voz': 'Esta semana leerás el mensaje de Valeria, armarás tu mapa de la comunicación con cinco situaciones reales y contarás en el foro una falla comunicativa que hayas vivido.'},
+  ],
+  'fuentes': 'Jakobson, R. (1984). Ensayos de lingüística general. Ariel; Shannon, C. E. y Weaver, W. (1949). The Mathematical Theory of Communication. University of Illinois Press; Ministerio de Educación de Guatemala (2019). Currículo Nacional Base. Bachillerato en Ciencias y Letras, Comunicación y Lenguaje.',
+ },
+
+ 'caso': {
+  'titulo': 'El mensaje de Valeria: cuando una clase virtual no se entiende',
+  'sub': 'Una lectura para identificar los elementos de la comunicación',
+  'gancho': 'Valeria envía una indicación a su grupo y cada integrante entiende algo distinto. Analiza qué falló en el proceso comunicativo. (Situación ficticia con fines didácticos.)',
+  'bloques': [
+   ['La situación', '<p>Valeria tiene 16 años, vive en Cobán y coordina un proyecto de ciencias con cinco compañeros. Un domingo por la noche escribe en el chat del grupo: <i>«Mañana a las 3 en el link, traigan lo de la presentación. Va con nota».</i> Adjunta un emoji de reloj y otro de risa.</p><p>Al día siguiente, tres compañeros entran a las 3 de la tarde, uno llega a las 3 de la madrugada porque el enlace estaba programado en otra zona horaria y otro cree que «lo de la presentación» es el cartel impreso, no las diapositivas. La reunión empieza tarde y la nota del grupo baja.</p>'],
+   ['Los elementos del proceso', '<p>Toda comunicación se puede descomponer en piezas. Valeria es la <b>emisora</b>, que elabora el mensaje; sus compañeros son los <b>receptores</b>, que lo reciben y lo interpretan. El <b>mensaje</b> es la indicación escrita. El <b>código</b> es el conjunto de signos que ambos comparten: el español informal del chat y los emojis. El <b>canal</b> es el medio por el que viaja, una aplicación de mensajería. El <b>referente</b> es aquello de lo que se habla: la reunión y la presentación. Y el <b>contexto</b> es la situación completa: un grupo escolar, un domingo por la noche, sin una clase en vivo donde aclarar dudas.</p>'],
+   ['Un modelo para entenderlo', '<p>El lingüista Roman Jakobson propuso que en todo acto de comunicación intervienen seis factores: emisor, receptor, mensaje, contexto (referente), código y canal. Su esquema parte de la teoría matemática de la comunicación de Shannon y Weaver, que describió además el <b>ruido</b> como aquello que deforma la señal entre el emisor y el receptor. Ambos modelos son una simplificación: en la vida real los papeles se alternan, porque quien recibe también responde y se convierte en emisor.</p>'],
+   ['Dónde apareció el ruido', '<p>Hubo <b>ruido semántico</b>: «lo de la presentación» admite dos interpretaciones y el emoji de risa hizo dudar si la nota iba en serio. Hubo <b>ruido técnico</b>: el enlace mostraba una zona horaria distinta de la del grupo. Ninguno de los dos es culpa de un receptor «distraído»; son fallas del diseño del mensaje.</p><p>Además, la comunicación fue <b>asincrónica</b>: nadie respondió de inmediato para preguntar «¿a qué presentación te refieres?», así que el error se descubrió cuando ya no tenía remedio.</p>'],
+   ['Lo que faltó del lenguaje no verbal', '<p>En una conversación presencial, la entonación, los gestos y la mirada indican si una frase es una orden, una broma o una duda. Un chat escrito elimina casi todo eso. Por esa razón las personas añaden <b>emojis</b>, que cumplen una función parecida al tono de voz: sugieren la actitud del emisor. Pero un mismo emoji puede leerse de forma distinta según la edad, la cultura o el grupo; es un código que solo funciona si ambos lo comparten.</p>'],
+  ],
+  'bloques2': [
+   ['Verbal y no verbal en una videollamada', '<p>Una clase virtual combina varios lenguajes a la vez. El <b>verbal</b> aparece en lo que se dice y en lo que se escribe en el chat. El <b>auditivo</b> incluye el tono, el volumen y los silencios. El <b>visual</b> incluye la presentación compartida, los colores y las imágenes. El <b>gestual</b> se ve cuando la cámara está encendida: asentir, sonreír, levantar la mano. Cuando uno de esos recursos falla, por ejemplo con la cámara apagada y el micrófono cerrado, el resto debe compensarlo con más claridad en las palabras.</p>'],
+   ['Sincrónica y asincrónica', '<p>En la comunicación <b>sincrónica</b> los participantes coinciden en el tiempo: una clase en vivo permite preguntar y corregir al instante. En la <b>asincrónica</b> hay un intervalo entre el mensaje y la respuesta: un foro, un correo o un chat leído horas después. Cuanto mayor es la distancia en el tiempo, más completo y menos ambiguo debe ser el mensaje, porque no habrá oportunidad inmediata de aclararlo.</p>'],
+   ['Lo que hace el grupo', '<p>Valeria propone un acuerdo: cada indicación debe incluir <b>qué</b> se debe hacer, <b>cuándo</b> (fecha y hora con zona horaria), <b>qué material</b> se debe llevar y una forma de confirmar, por ejemplo «responde con 👍 si entendiste». El grupo lo prueba la semana siguiente y todos llegan a tiempo con el material correcto.</p><p>Aprenden que comunicar bien no consiste solo en escribir o hablar, sino en <b>asegurarse de que el mensaje llegue como se pensó</b>. La confirmación, la claridad y la elección del canal son parte de la competencia lingüística.</p>'],
+   ['Por qué importa en tu vida', '<p>Los mismos elementos aparecen cuando entregas una tarea, le escribes a un docente, pides algo en un comercio o participas en una entrevista. Reconocerlos te permite diagnosticar qué falló cuando no te entienden y corregirlo: ¿fue el código, el canal, el contexto o un ruido? Esa mirada es el punto de partida de toda la unidad: el lenguaje como sistema, el signo y la evolución del español.</p>'],
+  ],
+  'linea': [['Domingo', 'Valeria envía el mensaje al chat'], ['Lunes', 'Tres llegan, uno se equivoca de hora y otro de material'], ['Martes', 'El grupo identifica el ruido'], ['Siguiente semana', 'Aplican el acuerdo de confirmación']],
+  'preguntas': [
+   'Identifica en la situación el emisor, el receptor, el mensaje, el código, el canal y el referente.',
+   '¿Qué tipo de ruido (semántico o técnico) apareció y cómo se habría evitado cada uno?',
+   '¿Qué lenguajes verbales y no verbales faltaron en el chat y habrían ayudado a aclarar la intención?',
+   'Redacta la indicación de Valeria de modo que no admita dos interpretaciones.'],
+  'fuentes': 'Situación ficticia elaborada con fines didácticos; cualquier parecido con personas reales es coincidencia. Marco teórico: Jakobson (1984), Ensayos de lingüística general; Shannon y Weaver (1949), The Mathematical Theory of Communication.',
+ },
+
+ 'guia': {
+  'titulo': 'El lenguaje como sistema de comunicación',
+  'minProduccion': 60,
+  'activacion': {
+   'titulo': '¿se entendió lo que quise decir?',
+   'etiqueta': 'Saberes previos · Cobán',
+   'html': '<p>Valeria escribió «traigan lo de la presentación» y cada compañero entendió algo distinto. El mensaje salió completo, pero no llegó igual. Para entender por qué, la lingüística estudia la [[comunicación|Proceso en el que un emisor envía un mensaje a un receptor mediante un código y un canal, dentro de un contexto, y espera que sea comprendido.]] como un sistema con varias piezas que deben funcionar juntas.</p>'
+           '<p>Hoy conocerás los tipos de lenguaje que usamos a diario y los elementos del proceso comunicativo. Con ellos podrás explicar por qué una conversación funciona o falla, tanto en persona como en una videollamada o en un chat.</p>',
+  },
+  'diag': {
+   'items': [
+    {'t': 'Solo comunicamos cuando usamos palabras.', 'v': 'F', 'e': 'Los gestos, la mirada, las imágenes y el tono de voz también comunican.'},
+    {'t': 'Para que haya comunicación se necesitan al menos un emisor y un receptor.', 'v': 'V', 'e': 'Son los dos participantes básicos del proceso.'},
+    {'t': 'Si el emisor habla claro, el mensaje siempre se entiende igual.', 'v': 'F', 'e': 'El ruido y el contexto del receptor pueden cambiar la interpretación.'},
+    {'t': 'Un chat escrito y una llamada en vivo tienen los mismos recursos para aclarar el mensaje.', 'v': 'F', 'e': 'En el chat faltan tono de voz y gestos.'}],
+   'pregunta': 'Antes de estudiar: recuerda un mensaje tuyo que alguien interpretó distinto de lo que querías decir. ¿Qué crees que falló?'},
+  'modulos': [
+   {'tipo': 'pestanas', 'titulo': 'Los tipos de lenguaje', 'intro': 'Abre cada pestaña y fíjate en qué recursos usa cada tipo de lenguaje.',
+    'tabs': [
+     {'t': 'Verbal', 'html': '<p>Usa <b>palabras</b>, habladas (oral) o escritas.</p><ul><li><b>Oral:</b> una conversación, una exposición, un audio.</li><li><b>Escrito:</b> un mensaje, un correo, un ensayo.</li></ul><p>Es el más preciso para explicar ideas, pero depende de que ambos dominen el mismo idioma.</p>'},
+     {'t': 'No verbal', 'html': '<p>Comunica <b>sin palabras</b>:</p><ul><li><b>Gestual:</b> gestos, expresión del rostro, postura, mirada.</li><li><b>Espacial:</b> la distancia a la que nos ponemos de otra persona.</li><li><b>Corporal:</b> movimientos y ademanes que acompañan lo que decimos.</li></ul><p>En una videollamada importa también dónde miras: mirar la cámara es como mirar a los ojos.</p>'},
+     {'t': 'Auditivo y visual', 'html': '<p>Son canales de percepción, y cada uno puede ser verbal o no verbal:</p><ul><li><b>Auditivo:</b> tono de voz, silencios, música, timbre de una alarma.</li><li><b>Visual:</b> imágenes, colores, señales de tránsito, emojis, infografías.</li></ul><p>Un semáforo, por ejemplo, comunica con lenguaje visual sin una sola palabra.</p>'}]},
+   {'tipo': 'tabla', 'titulo': 'Los elementos del proceso comunicativo', 'intro': 'Filtra por tipo y compara la definición y el ejemplo de cada elemento.',
+    'cols': ['Tipo', 'Elemento', 'Qué es', 'Ejemplo en un chat de clase'], 'filtroCol': 0,
+    'filas': [
+     ['Participantes', 'Emisor', 'Quien elabora y envía el mensaje', 'La docente que publica una indicación'],
+     ['Participantes', 'Receptor', 'Quien recibe e interpreta el mensaje', 'El estudiante que la lee'],
+     ['Mensaje', 'Mensaje', 'Lo que se quiere comunicar', '«Entreguen la tarea el viernes a las 6 p. m.»'],
+     ['Mensaje', 'Código', 'Conjunto de signos y reglas que ambos comparten', 'El español y los emojis del chat'],
+     ['Medio', 'Canal', 'Medio físico o técnico por el que viaja el mensaje', 'La plataforma Moodle o la app de mensajería'],
+     ['Medio', 'Referente', 'Aquello de lo que habla el mensaje', 'La tarea y su fecha de entrega'],
+     ['Entorno', 'Contexto', 'Situación y circunstancias de la comunicación', 'Aula virtual, fin de semana, fecha de cierre cercana']]},
+   {'tipo': 'lectura', 'titulo': 'El ruido y la comunicación sincrónica y asincrónica',
+    'html': '<p>El <b>ruido</b> es todo lo que interfiere para que el mensaje llegue tal como fue enviado. Puede ser <b>técnico</b> (mala conexión, audio cortado, enlace equivocado) o <b>semántico</b> (palabras ambiguas, tecnicismos que el receptor no conoce, un emoji que se interpreta de otra forma).</p>'
+            '<p>En la comunicación <b>sincrónica</b>, como una clase en vivo, emisor y receptor interactúan al mismo tiempo y pueden aclarar dudas al instante. En la <b>asincrónica</b>, como un foro o un correo, hay un intervalo entre el mensaje y la respuesta, y por eso conviene redactar con más claridad: fecha, hora, pasos concretos y una forma de confirmar que se entendió.</p>'},
+   {'tipo': 'acordeon', 'titulo': 'Cómo comunicar mejor en entornos digitales', 'intro': 'Tres hábitos para reducir el ruido.',
+    'items': [
+     {'t': 'Escribe mensajes completos y sin ambigüedad', 'html': '<p>Incluye qué, cuándo, cómo y para qué. Evita frases como «lo de siempre» o «ya saben».</p>'},
+     {'t': 'Elige el canal adecuado al propósito', 'html': '<p>Un aviso corto cabe en un chat; una explicación larga conviene hacerla por videollamada o por escrito con ejemplos.</p>'},
+     {'t': 'Confirma que el mensaje llegó', 'html': '<p>Pide una respuesta breve o resume lo acordado. Es la forma de comprobar que el receptor entendió lo que querías decir.</p>'}]},
+  ],
+  'glosario': [
+   ['Comunicación', 'Proceso en el que un emisor envía un mensaje a un receptor por un canal, usando un código, dentro de un contexto.'],
+   ['Lenguaje verbal', 'El que usa palabras, habladas o escritas.'],
+   ['Lenguaje no verbal', 'El que comunica sin palabras: gestos, postura, mirada, imágenes, sonidos.'],
+   ['Emisor', 'Quien elabora y envía el mensaje.'],
+   ['Receptor', 'Quien recibe e interpreta el mensaje.'],
+   ['Código', 'Conjunto de signos y reglas compartidos por emisor y receptor.'],
+   ['Canal', 'Medio físico o técnico por el que viaja el mensaje.'],
+   ['Referente', 'Aquello de lo que trata el mensaje.'],
+   ['Ruido', 'Interferencia técnica o semántica que impide que el mensaje llegue como fue enviado.']],
+  'pausa': 'piensa en tu última videollamada o chat de grupo. ¿Qué elemento del proceso comunicativo falló o se puede mejorar y cómo lo corregirías?',
+  'practicaA': {'titulo': 'Actividad A · ¿Qué elemento es?', 'intro': 'Lee cada situación y elige el elemento del proceso comunicativo que se señala.', 'tipo': 'op',
+   'items': [
+    {'c': '«Una docente explica un tema en una clase virtual.» ¿Qué elemento es la docente?', 'o': ['Receptor', 'Emisor', 'Canal', 'Referente'], 'k': 1, 'e': 'Quien elabora y envía el mensaje es el emisor.'},
+    {'c': '«El audio se corta y el estudiante solo oye la mitad de la frase.» ¿Qué se produjo?', 'o': ['Ruido técnico', 'Referente', 'Código', 'Lenguaje gestual'], 'k': 0, 'e': 'La interferencia del medio es ruido técnico.'},
+    {'c': '«Dos amigos se comunican con emojis que ambos entienden.» ¿Qué elemento comparten?', 'o': ['Canal', 'Emisor', 'Código', 'Contexto'], 'k': 2, 'e': 'Los emojis funcionan como un código compartido.'},
+    {'c': '«Una persona asiente con la cabeza mientras escucha.» ¿Qué tipo de lenguaje usa?', 'o': ['Verbal oral', 'Verbal escrito', 'Lenguaje no verbal', 'Ruido semántico'], 'k': 2, 'e': 'Un gesto comunica sin palabras.'},
+    {'c': '«Un anuncio dice "Pagos al fondo" y un cliente no sabe si es la caja o la bodega.» ¿Qué ruido ocurrió?', 'o': ['Técnico', 'Semántico', 'Gestual', 'Ninguno'], 'k': 1, 'e': 'La ambigüedad del mensaje es ruido semántico.'},
+    {'c': '«Una alumna envía su tarea por Moodle.» ¿Qué elemento es Moodle?', 'o': ['Receptor', 'Mensaje', 'Referente', 'Canal'], 'k': 3, 'e': 'Es el medio por el que viaja el mensaje.'}]},
+  'practicaB': {'titulo': 'Actividad B · ¿Qué tipo de lenguaje es?', 'intro': 'Clasifica cada ejemplo según el tipo de lenguaje que predomina.', 'tipo': 'clasif',
+   'categorias': ['Verbal', 'No verbal visual', 'No verbal auditivo o gestual'],
+   'items': [
+    {'t': 'Un mensaje de correo electrónico.', 'k': 'Verbal', 'e': 'Usa palabras escritas.'},
+    {'t': 'Una señal de alto en la calle.', 'k': 'No verbal visual', 'e': 'Comunica con color y forma, sin una conversación.'},
+    {'t': 'El tono de voz alegre al saludar.', 'k': 'No verbal auditivo o gestual', 'e': 'El tono comunica una emoción sin cambiar las palabras.'},
+    {'t': 'Una exposición oral en clase.', 'k': 'Verbal', 'e': 'Usa palabras habladas.'},
+    {'t': 'Un emoji de pulgar arriba.', 'k': 'No verbal visual', 'e': 'Es una imagen con un significado compartido.'},
+    {'t': 'Fruncir el ceño ante una pregunta.', 'k': 'No verbal auditivo o gestual', 'e': 'Es una expresión gestual.'}]},
+  'produccion': [
+   'Mapa de la comunicación: elige una situación real (un mensaje, una clase o un anuncio) y escribe quién es el emisor, el receptor, el mensaje, el código, el canal y el referente.',
+   'Analiza cinco situaciones comunicativas cotidianas: para cada una escribe qué tipo de lenguaje predomina y si hubo ruido.',
+   'Reflexión: reescribe un mensaje que haya sido mal interpretado para que no admita dos lecturas y explica qué cambiaste.'],
+  'foro': {'intro': 'En el foro <b>Una falla comunicativa</b> compartirás una experiencia. Prepara aquí tu borrador:', 'pasos': ['Cuenta qué mensaje fue mal entendido, sin dar nombres.', 'Explica qué elemento del proceso falló.', 'Propón cómo habría llegado mejor el mensaje.', 'Escribe al menos cuatro líneas.']},
+  'metas': ['Distingo el lenguaje verbal del no verbal.', 'Reconozco los lenguajes auditivo, visual y gestual.', 'Identifico los seis elementos del proceso comunicativo.', 'Explico cómo el ruido afecta el mensaje.', 'Aplico hábitos para comunicarme mejor en entornos digitales.'],
+ },
+
+ 'foro': {'titulo': 'Una falla comunicativa',
+  'pregunta': '¿Qué mensaje tuyo o de otra persona se interpretó distinto de lo que se quería decir y qué elemento del proceso comunicativo falló?',
+  'pasos': ['Cuenta la situación sin nombres ni datos personales.', 'Identifica el elemento que falló (emisor, receptor, código, canal, referente o contexto) y el tipo de ruido.', 'Propón cómo se habría evitado.'],
+  'extension': 'Tu respuesta debe tener al menos 4 líneas.',
+  'despues': 'comenta la publicación de un compañero y propón una mejora para su mensaje.'},
+
+ 'evidencia': {'titulo': 'Evidencia Semana 1', 'puntos': 10, 'tipo': 'Actividad práctica 1',
+  'producto': 'el mapa de la comunicación y el análisis de cinco situaciones (Momento 4, preguntas 1 y 2), con la reescritura de un mensaje mal interpretado.',
+  'rubrica': [['Mapa con los seis elementos identificados correctamente', '4 pts', '2-3 pts', '0-1 pts'], ['Análisis de cinco situaciones: tipo de lenguaje y ruido', '3 pts', '2 pts', '0-1 pts'], ['Reescritura clara del mensaje y explicación del cambio', '2 pts', '1 pt', '0 pts'], ['Redacción propia y prácticas resueltas', '1 pt', '0.5 pts', '0 pts']]},
+}

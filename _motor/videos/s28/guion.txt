@@ -1,0 +1,6 @@
+01|Una oración es como un rompecabezas, y cada palabra es una pieza con su función. Hoy aprenderás a reconocer las categorías gramaticales.
+02|Las categorías variables cambian de forma, por género, número o tiempo: sustantivo, adjetivo, artículo, pronombre y verbo. Las invariables nunca cambian: adverbio, preposición, conjunción e interjección.
+03|El sustantivo nombra personas, cosas o ideas. El adjetivo dice cómo es. El verbo expresa acción, estado o proceso. El adverbio modifica al verbo o al adjetivo. Y los nexos, preposición y conjunción, unen palabras y oraciones.
+04|Para analizar una oración, primero busca el verbo. Luego busca el sustantivo. Y clasifica el resto de las palabras según su función.
+05|Un mito común es creer que cada palabra tiene una sola categoría. Falso. La función en la oración decide la categoría. Canto puede ser verbo o sustantivo, según el contexto.
+06|Esta semana leerás el cuadro de categorías, identificarás cada una en oraciones reales y entregarás tu análisis. Recuerda: cada palabra tiene su función.

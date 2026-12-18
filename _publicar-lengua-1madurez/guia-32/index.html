@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía 32 · Regionalismos y préstamos lingüísticos · Comunicación y Lenguaje L1 · Primer año · Básico por Madurez</title>
+<style>
+
+:root{
+  --egv-navy:#1B2A4A;
+  --egv-blue:#2563EB;
+  --egv-orange:#F57C00;
+  --egv-white:#FFFFFF;
+  --egv-gray:#F3F4F6;
+  --egv-red:#DC2626;
+  --egv-line:#D7DCE5;
+  --egv-soft-blue:#E8EFFD;
+  --egv-soft-orange:#FFF1E0;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  background:var(--egv-gray);color:var(--egv-navy);
+  font-size:16px;line-height:1.6;-webkit-text-size-adjust:100%;
+}
+img,svg{max-width:100%}
+a{color:var(--egv-blue)}
+h1,h2,h3,h4{line-height:1.25;margin:0 0 .5em}
+p{margin:0 0 .9em}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.solo-print{display:none}
+
+/* ---------- Cintillo y barra superior ---------- */
+.cintillo{background:var(--egv-navy);color:var(--egv-white);font-size:.72rem;letter-spacing:.12em;text-align:center;padding:6px 10px;font-weight:700}
+.cintillo span{color:var(--egv-orange)}
+.toolbar{position:sticky;top:0;z-index:50;background:var(--egv-white);border-bottom:1px solid var(--egv-line);box-shadow:0 2px 10px rgba(27,42,74,.08)}
+.toolbar .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.marca{display:flex;align-items:center;gap:10px;margin-right:auto;min-width:0}
+.marca svg{width:44px;height:44px;flex:0 0 44px}
+.marca-txt{font-weight:800;font-size:.78rem;letter-spacing:.06em;line-height:1.2}
+.marca-txt small{display:block;font-weight:600;color:var(--egv-blue);letter-spacing:.02em;font-size:.72rem}
+.tb-btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn{appearance:none;border:2px solid transparent;border-radius:10px;padding:9px 14px;font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;display:inline-flex;align-items:center;gap:8px;line-height:1.2;text-decoration:none;transition:transform .12s,box-shadow .12s,background .12s}
+.btn:focus-visible{outline:3px solid var(--egv-orange);outline-offset:2px}
+.btn:hover{transform:translateY(-1px);box-shadow:0 4px 10px rgba(27,42,74,.15)}
+.btn svg{width:18px;height:18px;flex:0 0 18px}
+.btn-navy{background:var(--egv-navy);color:var(--egv-white)}
+.btn-blue{background:var(--egv-blue);color:var(--egv-white)}
+.btn-orange{background:var(--egv-orange);color:var(--egv-navy)}
+.btn-ghost{background:var(--egv-white);color:var(--egv-navy);border-color:var(--egv-line)}
+.btn[disabled],.btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none;pointer-events:none}
+.progreso{height:8px;background:#E5E7EB}
+.progreso-barra{height:100%;width:0;background:var(--egv-orange);transition:width .4s}
+.progreso-txt{font-size:.75rem;font-weight:700;padding:3px 16px;text-align:right;color:var(--egv-navy);background:var(--egv-white)}
+
+/* ---------- Bloques ---------- */
+main{padding:20px 0 10px}
+.card{background:var(--egv-white);border-radius:var(--radius);box-shadow:0 1px 3px rgba(27,42,74,.08);padding:22px;margin-bottom:20px;border:1px solid var(--egv-line)}
+.sec-titulo{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.sec-num{flex:0 0 auto;background:var(--egv-navy);color:var(--egv-white);border-radius:10px;padding:4px 10px;font-weight:800;font-size:.8rem;letter-spacing:.05em}
+.sec-titulo h2{margin:0;font-size:1.35rem}
+.etiqueta{display:inline-block;background:var(--egv-soft-orange);color:var(--egv-navy);border:1px solid var(--egv-orange);border-radius:999px;font-size:.75rem;font-weight:700;padding:2px 10px;margin-bottom:8px}
+.nota{background:var(--egv-soft-blue);border-left:5px solid var(--egv-blue);border-radius:10px;padding:12px 14px;margin:12px 0}
+.nota-naranja{background:var(--egv-soft-orange);border-left-color:var(--egv-orange)}
+.teoria{-webkit-user-select:none;-moz-user-select:none;user-select:none}
+
+/* Encabezado */
+.hero{background:var(--egv-navy);color:var(--egv-white);border-radius:var(--radius);padding:24px;margin-bottom:20px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:26px solid var(--egv-orange);opacity:.35}
+.hero h1{font-size:1.7rem;margin:6px 0 10px;position:relative;z-index:1}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:1}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 11px;font-size:.8rem;font-weight:600}
+.chip-o{background:var(--egv-orange);color:var(--egv-navy);border-color:var(--egv-orange)}
+.cnb{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px;position:relative;z-index:1}
+.cnb div{background:rgba(255,255,255,.08);border-radius:10px;padding:12px 14px;font-size:.9rem}
+.cnb b{display:block;color:var(--egv-orange);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+
+/* Ficha */
+.ficha{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:12px}
+.campo label{display:block;font-weight:700;font-size:.82rem;margin-bottom:4px}
+.campo input,.campo select{width:100%;padding:10px 12px;border:2px solid var(--egv-line);border-radius:10px;font:inherit;color:var(--egv-navy);background:var(--egv-white)}
+.campo input:focus,.campo select:focus,textarea:focus{outline:none;border-color:var(--egv-blue);box-shadow:0 0 0 3px rgba(37,99,235,.18)}
+
+/* Errores de validación */
+.egv-err{border-color:var(--egv-red)!important;box-shadow:0 0 0 3px rgba(220,38,38,.18)!important}
+.item.egv-err,.campo.egv-err,.bloque-val.egv-err{border:2px solid var(--egv-red)!important;border-radius:12px;background:#FEF2F2}
+.campo.egv-err input,.campo.egv-err select{border-color:var(--egv-red)}
+
+/* Pestañas */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:2px solid var(--egv-line);margin-bottom:14px}
+.tab{appearance:none;background:none;border:none;border-bottom:4px solid transparent;padding:10px 14px;font:inherit;font-weight:700;color:var(--egv-navy);cursor:pointer;margin-bottom:-2px;border-radius:8px 8px 0 0}
+.tab[aria-selected="true"]{border-bottom-color:var(--egv-orange);background:var(--egv-soft-orange)}
+.tab:focus-visible{outline:3px solid var(--egv-blue)}
+.tab-panel{display:none}
+.tab-panel.activo{display:block}
+.print-sub{display:none}
+.lista-car{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0;list-style:none;margin:0}
+.lista-car li{background:var(--egv-gray);border-radius:10px;padding:10px 12px}
+.lista-car b{color:var(--egv-blue)}
+
+/* Flashcards 3D */
+.fc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.fc{perspective:1000px;height:265px;cursor:pointer;border:none;background:none;padding:0;font:inherit;color:inherit;text-align:left}
+.fc:focus-visible{outline:3px solid var(--egv-orange);outline-offset:3px;border-radius:var(--radius)}
+.fc-inner{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.fc.girada .fc-inner{transform:rotateY(180deg)}
+.fc-cara{position:absolute;inset:0;border-radius:var(--radius);padding:16px;-webkit-backface-visibility:hidden;backface-visibility:hidden;display:flex;flex-direction:column;overflow:auto}
+.fc-frente{background:var(--egv-navy);color:var(--egv-white);align-items:center;justify-content:center;text-align:center;border-bottom:6px solid var(--egv-orange)}
+.fc-frente .ico{font-size:2.6rem;line-height:1}
+.fc-frente h3{margin:10px 0 4px;font-size:1.25rem}
+.fc-frente small{opacity:.8}
+.fc-dorso{background:var(--egv-white);border:2px solid var(--egv-blue);transform:rotateY(180deg);font-size:.86rem;line-height:1.45}
+.fc-dorso h4{color:var(--egv-blue);margin-bottom:6px}
+.fc-dorso p{margin:0 0 6px}
+
+/* Mapa conceptual */
+.mapa-wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;align-items:start}
+.mapa svg{width:100%;height:auto;display:block}
+.nodo{cursor:pointer}
+.nodo rect{fill:var(--egv-white);stroke:var(--egv-blue);stroke-width:2.5;transition:fill .2s}
+.nodo text{fill:var(--egv-navy);font-weight:800;font-size:22px;font-family:inherit}
+.nodo.visto rect{fill:var(--egv-soft-blue)}
+.nodo.activo rect{fill:var(--egv-orange);stroke:var(--egv-navy)}
+.nodo:focus{outline:none}
+.nodo:focus-visible rect{stroke:var(--egv-orange);stroke-width:5}
+.mapa-panel{background:var(--egv-gray);border-radius:var(--radius);padding:16px;min-height:220px;border:2px dashed var(--egv-line)}
+.mapa-panel h4{color:var(--egv-blue)}
+.contador{font-size:.82rem;font-weight:700;color:var(--egv-blue)}
+
+/* Lectura crítica */
+.lectura{background:#FBFCFE;border:1px solid var(--egv-line);border-radius:var(--radius);padding:18px 20px;font-size:1.02rem}
+.glosa{border-bottom:2px dotted var(--egv-orange);font-weight:600;cursor:help;position:relative;outline:none}
+.glosa .tip{position:absolute;left:0;bottom:calc(100% + 8px);width:min(270px,78vw);background:var(--egv-navy);color:var(--egv-white);font-weight:400;font-size:.82rem;line-height:1.4;padding:10px 12px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .15s,transform .15s,visibility .15s;z-index:20;pointer-events:none}
+.glosa:hover .tip,.glosa:focus .tip{opacity:1;visibility:visible;transform:none}
+.glosa:focus-visible{background:var(--egv-soft-orange)}
+
+/* Actividades */
+.item{border:1px solid var(--egv-line);border-radius:12px;padding:14px;margin-bottom:12px;background:var(--egv-white)}
+.item-q{font-weight:700;margin-bottom:8px}
+.opciones{display:flex;flex-direction:column;gap:6px}
+.opciones.fila{flex-direction:row;flex-wrap:wrap}
+.op{display:flex;align-items:flex-start;gap:8px;padding:8px 10px;border:2px solid var(--egv-line);border-radius:10px;cursor:pointer;background:var(--egv-white)}
+.op:hover{border-color:var(--egv-blue)}
+.op input{margin-top:4px;accent-color:var(--egv-blue)}
+.op.sel{border-color:var(--egv-blue);background:var(--egv-soft-blue)}
+.item select{padding:9px 10px;border:2px solid var(--egv-line);border-radius:10px;font:inherit;color:var(--egv-navy);background:var(--egv-white);max-width:100%}
+.fb{display:none;margin-top:10px;padding:10px 12px;border-radius:10px;font-size:.92rem}
+.fb.ok{display:block;background:var(--egv-soft-blue);border-left:5px solid var(--egv-blue)}
+.fb.mal{display:block;background:#FEF2F2;border-left:5px solid var(--egv-red)}
+.item.correcto{border-color:var(--egv-blue)}
+.item.incorrecto{border-color:var(--egv-red)}
+.acciones{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.puntaje{font-weight:800;background:var(--egv-soft-orange);border:2px solid var(--egv-orange);border-radius:10px;padding:8px 14px}
+.clasif{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+
+/* Respuestas abiertas */
+.abierta{margin-bottom:18px}
+textarea{width:100%;min-height:120px;resize:none;overflow:hidden;padding:12px 14px;border:2px solid var(--egv-line);border-radius:12px;font:inherit;color:var(--egv-navy);background:var(--egv-white);line-height:1.55}
+.contador-p{font-size:.8rem;font-weight:700;margin-top:4px;color:#6B7280}
+.contador-p.cumple{color:var(--egv-blue)}
+.meta-tabla{width:100%;border-collapse:collapse;font-size:.92rem}
+.meta-tabla th,.meta-tabla td{border-bottom:1px solid var(--egv-line);padding:10px 8px;text-align:left;vertical-align:middle}
+.meta-tabla th{background:var(--egv-navy);color:var(--egv-white);font-size:.8rem}
+.meta-tabla td.c{text-align:center;white-space:nowrap}
+.meta-tabla tr.egv-err td{background:#FEF2F2}
+.meta-tabla input{accent-color:var(--egv-orange);width:18px;height:18px}
+
+/* Pie */
+.pie-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:6px 0 16px}
+footer{background:var(--egv-navy);color:var(--egv-white);padding:18px 0;font-size:.82rem;margin-top:10px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+
+/* Toast y modal */
+.toast-zona{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:200;display:flex;flex-direction:column;gap:8px;width:min(560px,calc(100% - 24px));pointer-events:none}
+.toast{background:var(--egv-navy);color:var(--egv-white);border-left:6px solid var(--egv-orange);border-radius:12px;padding:12px 16px;box-shadow:0 10px 26px rgba(0,0,0,.25);font-size:.92rem;pointer-events:auto;animation:entra .25s ease-out}
+.toast.error{border-left-color:var(--egv-red)}
+.toast ul{margin:6px 0 0;padding-left:18px}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.modal-fondo{position:fixed;inset:0;background:rgba(27,42,74,.55);z-index:300;display:none;align-items:center;justify-content:center;padding:16px}
+.modal-fondo.abierto{display:flex}
+.modal{background:var(--egv-white);border-radius:var(--radius);padding:22px;max-width:440px;width:100%;border-top:6px solid var(--egv-orange)}
+
+/* Modo pantalla completa alternativo */
+body.pseudo-fs .toolbar{position:fixed;left:0;right:0}
+body.pseudo-fs main{padding-top:110px}
+body.pseudo-fs .wrap{max-width:1280px}
+body.pseudo-fs{font-size:17px}
+
+@media (max-width:820px){
+  .ficha{grid-template-columns:1fr 1fr}
+  .ficha .campo:first-child{grid-column:1/-1}
+  .cnb,.lista-car,.mapa-wrap{grid-template-columns:1fr}
+  .fc-grid{grid-template-columns:1fr 1fr}
+  .clasif{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .fc-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.35rem}
+  .card{padding:16px}
+  .marca-txt small{display:none}
+  .btn{padding:8px 10px;font-size:.82rem}
+}
+
+/* ---------- Impresión / evidencia PDF ---------- */
+@media print{
+  @page{size:letter;margin:14mm}
+  html,body{background:#fff!important;font-size:11pt}
+  .no-print,.toolbar,.progreso,.progreso-txt,.toast-zona,.modal-fondo,.pie-nav,.acciones .btn,.tabs,.solo-pantalla{display:none!important}
+  .solo-print{display:block!important}
+  .card{box-shadow:none;border:1px solid #bbb;break-inside:auto;page-break-inside:auto}
+  .hero{background:#fff!important;color:var(--egv-navy)!important;border:2px solid var(--egv-navy)}
+  .hero::after{display:none}
+  .chip{border-color:var(--egv-navy);color:var(--egv-navy)}
+  .cnb div{background:#f6f7f9}
+  .tab-panel{display:block!important;margin-bottom:10px}
+  .print-sub{display:block;color:var(--egv-blue);border-bottom:1px solid #ccc;margin-top:8px}
+  .fc-grid{grid-template-columns:1fr 1fr}
+  .fc{height:auto;break-inside:avoid}
+  .fc-inner{transform:none!important;height:auto}
+  .fc-cara{position:static;transform:none!important;-webkit-backface-visibility:visible;backface-visibility:visible;border-radius:8px}
+  .fc-frente{padding:6px;border-bottom:3px solid var(--egv-orange);background:#fff!important;color:var(--egv-navy)!important;border:1px solid var(--egv-navy)}
+  .fc-frente .ico,.fc-frente small{display:none}
+  .mapa-wrap{grid-template-columns:1fr}
+  .mapa-panel{display:none}
+  .glosa .tip{display:none}
+  .teoria{-webkit-user-select:text;user-select:text}
+  a{color:var(--egv-navy);text-decoration:none}
+  footer{background:#fff;color:var(--egv-navy);border-top:2px solid var(--egv-navy)}
+  .evid{border:3px solid var(--egv-navy);border-radius:10px;padding:14px;margin-bottom:14px}
+  .evid-cab{display:flex;align-items:center;gap:12px;border-bottom:3px solid var(--egv-orange);padding-bottom:8px;margin-bottom:10px}
+  .evid-cab svg{width:52px;height:52px}
+  .evid h2{font-size:14pt;margin:0}
+  .evid table{width:100%;border-collapse:collapse;font-size:10pt}
+  .evid td,.evid th{border:1px solid #999;padding:4px 6px;vertical-align:top;text-align:left}
+  .evid th{background:#eef1f6;width:30%}
+  .reg h3{font-size:12pt;color:var(--egv-blue);margin:12px 0 4px;border-bottom:1px solid #ccc}
+  .reg .resp{white-space:pre-wrap;border:1px solid #ccc;border-radius:6px;padding:6px 8px;margin:2px 0 8px;font-size:10pt}
+  .reg ol{margin:0;padding-left:20px;font-size:10pt}
+  .sello{display:inline-block;border:2px solid var(--egv-navy);border-radius:6px;padding:2px 8px;font-weight:800}
+  .sello.pend{border-color:var(--egv-red);color:var(--egv-red)}
+  .salto{break-before:page;page-break-before:always}
+}
+
+/* ---- Módulos adicionales ---- */
+.acord details{border:1px solid var(--egv-line);border-radius:12px;margin-bottom:10px;background:var(--egv-white);overflow:hidden}
+.acord summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;display:flex;align-items:center;gap:10px}
+.acord summary::-webkit-details-marker{display:none}
+.acord summary::before{content:"+";display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--egv-orange);color:var(--egv-navy);font-weight:900;flex:0 0 24px}
+.acord details[open] summary::before{content:"−"}
+.acord details[open] summary{background:var(--egv-soft-orange)}
+.acord .acc-body{padding:12px 18px 6px}
+.linea-pista{display:flex;gap:0;overflow-x:auto;padding:18px 4px 8px;position:relative;scrollbar-width:thin}
+.linea-pista::before{content:"";position:absolute;left:0;right:0;top:38px;height:4px;background:var(--egv-line)}
+.hito{flex:1 0 120px;position:relative;background:none;border:none;font:inherit;color:var(--egv-navy);cursor:pointer;padding:0 6px;text-align:center}
+.hito .punto{display:block;width:22px;height:22px;border-radius:50%;background:var(--egv-white);border:4px solid var(--egv-blue);margin:9px auto 8px;position:relative;z-index:1;transition:transform .15s}
+.hito .fecha{display:block;font-weight:800;font-size:.85rem;color:var(--egv-blue)}
+.hito .rot{display:block;font-size:.8rem;line-height:1.3}
+.hito.visto .punto{background:var(--egv-soft-blue)}
+.hito.activo .punto{background:var(--egv-orange);border-color:var(--egv-navy);transform:scale(1.2)}
+.hito:focus-visible{outline:3px solid var(--egv-orange);border-radius:8px}
+.linea-panel{background:var(--egv-gray);border-radius:var(--radius);padding:16px;border:2px dashed var(--egv-line);margin-top:10px;min-height:120px}
+.datos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.dato{background:var(--egv-navy);color:var(--egv-white);border-radius:var(--radius);padding:16px;border-bottom:6px solid var(--egv-orange)}
+.dato b{display:block;font-size:1.7rem;color:var(--egv-orange);line-height:1.1;margin-bottom:4px}
+.dato small{display:block;opacity:.8;font-size:.75rem;margin-top:6px}
+.filtros{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.filtros button{border:2px solid var(--egv-line);background:var(--egv-white);border-radius:999px;padding:5px 12px;font:inherit;font-weight:700;font-size:.85rem;color:var(--egv-navy);cursor:pointer}
+.filtros button[aria-pressed="true"]{background:var(--egv-orange);border-color:var(--egv-orange)}
+.tabla-wrap{overflow-x:auto}
+.tabla-c{width:100%;border-collapse:collapse;font-size:.92rem;min-width:560px}
+.tabla-c th{background:var(--egv-navy);color:var(--egv-white);text-align:left;padding:10px;font-size:.82rem}
+.tabla-c td{border-bottom:1px solid var(--egv-line);padding:10px;vertical-align:top}
+.tabla-c tr:nth-child(even) td{background:#FAFBFD}
+.tabla-c tr[hidden]{display:none}
+.just{margin-top:10px}
+.just label{font-size:.85rem;font-weight:700;display:block;margin-bottom:4px}
+.just textarea{min-height:70px}
+.orden-lista{list-style:none;margin:0;padding:0;counter-reset:ord}
+.orden-lista li{display:flex;align-items:center;gap:10px;border:2px solid var(--egv-line);border-radius:12px;padding:10px 12px;margin-bottom:8px;background:var(--egv-white)}
+.orden-lista li::before{counter-increment:ord;content:counter(ord);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--egv-navy);color:var(--egv-white);font-weight:800;flex:0 0 28px}
+.orden-lista li span{flex:1}
+.orden-lista li.bien{border-color:var(--egv-blue);background:var(--egv-soft-blue)}
+.orden-lista li.malo{border-color:var(--egv-red);background:#FEF2F2}
+.mv{border:2px solid var(--egv-line);background:var(--egv-white);border-radius:8px;width:34px;height:34px;font-size:1rem;cursor:pointer;color:var(--egv-navy)}
+.mv:disabled{opacity:.35;cursor:default}
+.modulo{margin-top:26px}
+.modulo:first-of-type{margin-top:6px}
+.modulo>h3{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.modulo .tipo-m{font-size:.72rem;font-weight:800;color:var(--egv-blue);background:var(--egv-soft-blue);border-radius:999px;padding:2px 10px}
+@media print{
+  .acord details{break-inside:avoid}
+  .acord summary::before{display:none}
+  .linea-pista,.linea-panel,.filtros{display:none!important}
+  .tabla-c tr[hidden]{display:table-row!important}
+  .datos-grid{grid-template-columns:repeat(3,1fr)}
+  .dato{background:#fff!important;color:var(--egv-navy)!important;border:1px solid var(--egv-navy)}
+}
+.num-resp{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:6px}.num-in{font-size:17px;padding:8px 12px;border:2px solid #cbd5e1;border-radius:10px;min-width:150px;max-width:220px}.num-in:focus{outline:3px solid #93c5fd;border-color:#2563EB}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;font-size:.92em;line-height:1.15}.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}.fr>span:last-child{padding:0 3px}
+.mx{font-family:'Cambria Math','STIX Two Math','Times New Roman',serif;font-size:1.08em;white-space:nowrap}.formula{display:block;text-align:center;font-family:'Cambria Math','STIX Two Math','Times New Roman',serif;font-size:1.25em;background:#F3F6FD;border-radius:10px;padding:10px 12px;margin:10px 0;overflow-x:auto}
+.glos-panel{border:2px solid var(--egv-blue);border-radius:var(--radius);background:var(--egv-soft-blue);margin:0 0 18px;overflow:hidden}
+.glos-panel summary{cursor:pointer;padding:12px 16px;font-weight:800;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.glos-panel dl{margin:0;padding:4px 16px 14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.glos-panel dl>div{background:#fff;border-radius:10px;padding:10px 12px;border-left:5px solid var(--egv-orange)}
+.glos-panel dt{font-weight:800;color:var(--egv-blue)}.glos-panel dd{margin:2px 0 0;font-size:.92rem}
+@media print{.glos-panel{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="egv-iso" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="30" fill="#1B2A4A"/>
+      <circle cx="32" cy="32" r="25" fill="none" stroke="#2563EB" stroke-width="3.5"/>
+      <path d="M32 9 A23 23 0 0 1 55 32" fill="none" stroke="#F57C00" stroke-width="4" stroke-linecap="round"/>
+      <text x="32" y="38.5" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="800" font-size="17" fill="#FFFFFF" letter-spacing=".5">EGV</text>
+    </symbol></defs></svg>
+<div class="cintillo no-print">COLEGIO EDUCA GUATE VIRTUAL <span>•</span> CICLO BÁSICO POR MADUREZ</div>
+<header class="toolbar" id="toolbar">
+  <div class="wrap">
+    <div class="marca"><svg role="img" aria-label="Isotipo EGV"><use href="#egv-iso"/></svg><div class="marca-txt">COLEGIO EDUCA GUATE VIRTUAL<small id="marcaSub"></small></div></div>
+    <div class="tb-btns">
+      <button class="btn btn-ghost" id="btnFS" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span id="btnFSTxt">Modo Pantalla Completa</span></button>
+      <button class="btn btn-orange" id="btnPDF" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Validar y Descargar Evidencia PDF</button>
+    </div>
+  </div>
+  <div class="progreso" role="progressbar" aria-label="Progreso de la guía" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progreso"><div class="progreso-barra" id="progresoBarra"></div></div>
+  <div class="progreso-txt" id="progresoTxt">Progreso: 0 %</div>
+</header>
+
+<main class="wrap">
+  <section class="solo-print evid" id="evidencia" aria-hidden="true">
+    <div class="evid-cab"><svg><use href="#egv-iso"/></svg><div><div style="font-weight:800;letter-spacing:.06em">COLEGIO EDUCA GUATE VIRTUAL</div><div style="font-size:9pt">COLEGIO EDUCA GUATE VIRTUAL • CICLO BÁSICO POR MADUREZ</div><h2 id="ev-titulo"></h2></div></div>
+    <table>
+      <tr><th>Estudiante</th><td id="ev-nombre"></td></tr>
+      <tr><th>Carné</th><td id="ev-carne"></td></tr>
+      <tr><th>Grado y sección</th><td id="ev-grado"></td></tr>
+      <tr><th>Fecha de trabajo</th><td id="ev-fecha"></td></tr>
+      <tr><th>Evidencia generada</th><td id="ev-generada"></td></tr>
+      <tr><th>Asignatura</th><td id="ev-asig"></td></tr>
+      <tr><th>Puntaje de práctica</th><td id="ev-puntaje"></td></tr>
+      <tr><th>Estado</th><td id="ev-estado"></td></tr>
+    </table>
+    <div class="reg" id="ev-registro"></div>
+  </section>
+
+  <section class="hero teoria" id="hero"></section>
+
+  <section class="card" aria-labelledby="ficha-t">
+    <div class="sec-titulo"><span class="sec-num">FICHA</span><h2 id="ficha-t">Datos del estudiante</h2></div>
+    <div class="ficha">
+      <div class="campo" id="c-nombre"><label for="f-nombre">Nombre completo</label><input id="f-nombre" type="text" autocomplete="name" data-est="nombre" placeholder="Nombres y apellidos"></div>
+      <div class="campo" id="c-carne"><label for="f-carne">Carné</label><input id="f-carne" type="text" data-est="carne" placeholder="Ej.: 2027-0000"></div>
+      <div class="campo" id="c-grado"><label for="f-grado">Grado</label><input id="f-grado" type="text" data-est="grado" value="Primer año Básico por Madurez"></div>
+      <div class="campo" id="c-seccion"><label for="f-seccion">Sección</label><select id="f-seccion" data-est="seccion"><option value="">Elige…</option><option>A</option><option>B</option><option>C</option><option>Única</option></select></div>
+      <div class="campo" id="c-fecha"><label for="f-fecha">Fecha</label><input id="f-fecha" type="date" data-est="fecha"></div>
+    </div>
+    <p style="margin:12px 0 0;font-size:.85rem">Tus datos y respuestas se guardan automáticamente en este navegador. Al terminar, usa <b>Validar y Descargar Evidencia PDF</b> y sube el archivo a Moodle.</p>
+  </section>
+
+  <section class="card" aria-labelledby="act-t">
+    <div class="sec-titulo"><span class="sec-num">MOMENTO 1</span><h2 id="act-t"></h2></div>
+    <div class="teoria" id="activacion"></div>
+    <div class="solo-pantalla">
+      <h3 style="margin-top:18px">Actividad diagnóstica: ¿qué sabes ya?</h3>
+      <p>Indica si cada afirmación es verdadera o falsa. Recibirás una explicación inmediata; esta parte no tiene punteo, pero debes responderla toda.</p>
+      <div id="diag"></div>
+      <div class="abierta">
+        <label for="t-diag" class="item-q" style="display:block" id="diagPregunta"></label>
+        <textarea id="t-diag" data-resp="diag_texto" data-min="35" placeholder="Escribe con tus propias palabras…"></textarea>
+        <div class="contador-p" data-contador="t-diag"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="des-t">
+    <div class="sec-titulo"><span class="sec-num">MOMENTO 2</span><h2 id="des-t">Desarrollo: construyo el conocimiento</h2></div>
+    <details class="glos-panel" id="glosarioBox"><summary></summary><dl id="glosarioLista"></dl></details>
+    <div id="modulos"></div>
+    <div class="solo-print" id="glosarioPrint"></div>
+    <div class="nota nota-naranja teoria" id="pausa"></div>
+  </section>
+
+  <section class="card solo-pantalla" aria-labelledby="pra-t">
+    <div class="sec-titulo"><span class="sec-num">MOMENTO 3</span><h2 id="pra-t">Práctica: aplico lo aprendido</h2></div>
+    <div class="bloque-val" id="bloqueA" style="padding:4px">
+      <h3 id="paTitulo"></h3><p id="paIntro"></p>
+      <div id="practicaA"></div>
+      <div class="acciones"><button class="btn btn-blue" type="button" data-verificar="A">Verificar Respuestas</button><button class="btn btn-ghost" type="button" data-reintentar="A" hidden>Reintentar</button><span class="puntaje" id="puntajeA" hidden></span></div>
+    </div>
+    <div class="bloque-val" id="bloqueB" style="padding:4px;margin-top:22px">
+      <h3 id="pbTitulo"></h3><p id="pbIntro"></p>
+      <div id="practicaB"></div>
+      <div class="acciones"><button class="btn btn-blue" type="button" data-verificar="B">Verificar Respuestas</button><button class="btn btn-ghost" type="button" data-reintentar="B" hidden>Reintentar</button><span class="puntaje" id="puntajeB" hidden></span></div>
+    </div>
+  </section>
+
+  <section class="card solo-pantalla" aria-labelledby="pro-t">
+    <div class="sec-titulo"><span class="sec-num">MOMENTO 4</span><h2 id="pro-t">Producción y reflexión</h2></div>
+    <p>Responde con tus propias palabras. Cada respuesta necesita <b>al menos <span id="minProd"></span> palabras</b>.</p>
+    <div id="produccion"></div>
+    <div class="nota nota-naranja" style="margin-top:20px" id="capsula"></div>
+    <div class="abierta">
+      <label for="t-foro" class="item-q" style="display:block">Borrador de mi participación en el foro</label>
+      <textarea id="t-foro" data-resp="foro" data-min="35" placeholder="Escribe tu borrador…"></textarea>
+      <div class="contador-p" data-contador="t-foro"></div>
+    </div>
+    <h3 style="margin-top:20px">Lista de cotejo metacognitiva</h3>
+    <p>Sé honesto contigo: marca una opción en cada fila.</p>
+    <div style="overflow-x:auto"><table class="meta-tabla" id="metaTabla"><thead><tr><th>Criterio</th><th class="c">Sí</th><th class="c">En proceso</th><th class="c">Aún no</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <nav class="pie-nav" aria-label="Navegación entre lecciones">
+    <a class="btn btn-ghost" id="btnAnterior" href="#">← Lección Anterior</a>
+    <button class="btn btn-ghost" type="button" id="btnReiniciar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>Reiniciar guía</button>
+    <a class="btn btn-navy" id="btnSiguiente" href="#">Siguiente Lección →</a>
+  </nav>
+</main>
+<footer><div class="wrap"><div style="display:flex;align-items:center;gap:10px"><svg width="34" height="34" aria-hidden="true"><use href="#egv-iso"/></svg><b>COLEGIO EDUCA GUATE VIRTUAL</b></div><div id="pieTxt"></div></div></footer>
+<div class="toast-zona" id="toasts" aria-live="assertive"></div>
+<div class="modal-fondo" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalT"><div class="modal"><h3 id="modalT">¿Reiniciar la guía?</h3><p>Se borrarán tus datos, respuestas y puntajes guardados en este navegador. Esta acción no se puede deshacer.</p><div class="acciones" style="justify-content:flex-end"><button class="btn btn-ghost" type="button" id="modalNo">Cancelar</button><button class="btn btn-navy" type="button" id="modalSi" style="background:#DC2626">Sí, reiniciar</button></div></div></div>
+
+<script>
+var DATA = {"titulo": "Regionalismos y préstamos lingüísticos", "minProduccion": 60, "activacion": {"titulo": "palabras con historia", "etiqueta": "Saberes previos · lenguas", "html": "<p>Cuando dices «chocolate» o «tomate», hablas náhuatl sin saberlo. Esas palabras son [[préstamos lingüísticos|Palabras que una lengua toma de otra.]] que llegaron hace siglos y ya forman parte del español.<\/p><p>Hoy investigarás de dónde vienen las palabras y armarás un glosario.<\/p>"}, "diag": {"items": [{"t": "«Chocolate» viene del náhuatl.", "v": "V", "e": "Es un préstamo del náhuatl."}, {"t": "El español viene del griego.", "v": "F", "e": "Viene del latín."}, {"t": "En Guatemala se hablan 22 idiomas mayas.", "v": "V", "e": "Además del xinka, el garífuna y el español."}, {"t": "Una sola variedad del español es la correcta.", "v": "F", "e": "Cada región tiene su variedad válida."}], "pregunta": "Antes de estudiar: ¿qué palabra de tu región no se usa en otras partes?"}, "modulos": [{"tipo": "tabla", "titulo": "Mapa de préstamos", "intro": "Filtra por origen.", "cols": ["Origen", "Palabras", "Significado", "Dato"], "filtroCol": 0, "filas": [["Náhuatl", "chocolate, tomate", "Alimentos", "Llegaron a América y al mundo"], ["Náhuatl", "aguacate, chile", "Alimentos", "De uso diario en Guatemala"], ["Árabe", "aceite, azúcar", "Alimentos", "Llegaron en la Edad Media"], ["Árabe", "ojalá, almohada", "Expresión y objeto", "Hoy parte del español"], ["Taíno", "hamaca, huracán", "Objeto y fenómeno", "De las islas del Caribe"], ["Inglés", "fútbol, internet", "Deporte y tecnología", "Préstamo reciente"]]}, {"tipo": "tarjetas", "titulo": "Conceptos clave", "intro": "Toca cada tarjeta.", "cards": [{"n": "Dialecto", "ico": "🗣️", "html": "<p>Variedad regional de una lengua.<\/p>"}, {"n": "Sustrato", "ico": "⬇️", "html": "<p>Lengua anterior que influye en la que se impone.<\/p>"}, {"n": "Superestrato", "ico": "⬆️", "html": "<p>Lengua de un grupo que llega y influye, pero no se impone.<\/p>"}, {"n": "Pidgin", "ico": "🤝", "html": "<p>Lengua simplificada para comunicar a grupos sin lengua común.<\/p>"}]}, {"tipo": "lectura", "titulo": "Cómo armar tu glosario", "html": "<p>Elige ocho palabras que uses a diario. Para cada una, escribe: (1) la palabra, (2) su significado, (3) su origen (consulta el diccionario o a un mayor) y (4) una oración.<\/p><p><i>Ejemplo: aguacate. Fruto de pulpa verde. Del náhuatl ahuacatl. «Me gusta el aguacate en el desayuno».<\/i><\/p>"}, {"tipo": "acordeon", "titulo": "Dónde buscar", "intro": "Abre cada fuente.", "items": [{"t": "Diccionario de la RAE", "html": "<p>Indica el origen de cada palabra, entre corchetes.<\/p>"}, {"t": "Personas mayores", "html": "<p>Conocen palabras y usos propios de tu comunidad.<\/p>"}, {"t": "Academia de Lenguas Mayas", "html": "<p>Información sobre los idiomas mayas de Guatemala.<\/p>"}]}], "glosario": [["Préstamo lingüístico", "Palabra tomada de otra lengua."], ["Dialecto", "Variedad regional de una lengua."], ["Sustrato", "Lengua anterior que influye en otra."], ["Superestrato", "Lengua de un grupo que llega y no se impone."], ["Pidgin", "Lengua simplificada de contacto."], ["Regionalismo", "Palabra propia de una región."], ["Voseo", "Uso de «vos» en lugar de «tú»."]], "pausa": "piensa en una palabra de tu región que no se use en otras partes. ¿Qué significa?", "practicaA": {"titulo": "Actividad A · Historia y préstamos", "intro": "Elige la respuesta correcta.", "tipo": "op", "items": [{"c": "El español viene del…", "o": ["griego", "latín", "árabe", "náhuatl"], "k": 1, "e": "Del latín."}, {"c": "«Chocolate» es un préstamo del…", "o": ["inglés", "árabe", "náhuatl", "francés"], "k": 2, "e": "Del náhuatl."}, {"c": "«Azúcar» es un préstamo del…", "o": ["árabe", "náhuatl", "inglés", "quechua"], "k": 0, "e": "Del árabe."}, {"c": "Una variedad regional de una lengua se llama…", "o": ["pidgin", "dialecto", "sustrato", "préstamo"], "k": 1, "e": "Dialecto."}, {"c": "El voseo consiste en…", "o": ["usar «vos» en lugar de «tú»", "hablar náhuatl", "escribir con v", "cantar"], "k": 0, "e": "Es frecuente en Guatemala."}, {"c": "En Guatemala se hablan…", "o": ["solo español", "22 idiomas mayas, garífuna, xinka y español", "solo idiomas mayas", "inglés y francés"], "k": 1, "e": "Según la Ley de Idiomas Nacionales."}]}, "practicaB": {"titulo": "Actividad B · ¿De qué idioma viene?", "intro": "Clasifica cada palabra según el idioma de origen.", "tipo": "clasif", "categorias": ["Náhuatl", "Árabe", "Taíno", "Inglés"], "items": [{"t": "chocolate", "k": "Náhuatl", "e": "Del náhuatl."}, {"t": "aceite", "k": "Árabe", "e": "Del árabe."}, {"t": "hamaca", "k": "Taíno", "e": "Del taíno."}, {"t": "fútbol", "k": "Inglés", "e": "Del inglés."}, {"t": "tomate", "k": "Náhuatl", "e": "Del náhuatl."}, {"t": "azúcar", "k": "Árabe", "e": "Del árabe."}, {"t": "huracán", "k": "Taíno", "e": "Del taíno."}, {"t": "internet", "k": "Inglés", "e": "Del inglés."}]}, "produccion": ["Glosario: arma un glosario de ocho palabras con su significado, su origen y una oración.", "Regionalismos: escribe tres palabras propias de tu región, su significado y una oración con cada una.", "Reflexión: escribe un párrafo de cinco líneas sobre la importancia de valorar todas las variedades del idioma."], "foro": {"intro": "En el foro <b>Palabras con historia<\/b> compartirás una palabra y su origen. Prepara aquí tu borrador:", "pasos": ["Escribe la palabra.", "Indica su origen y significado.", "Escribe una oración.", "Escribe al menos tres líneas."]}, "metas": ["Reconozco el origen del español.", "Identifico préstamos lingüísticos.", "Valoro las variedades dialectales.", "Elaboro un glosario con fuentes."], "num": "32", "semana": 32, "unidad": "IV", "unidadNombre": "Gramática, léxico, sociolingüística y producción de recursos", "competencia": {"n": "Competencia 5 · CNB", "t": "Utiliza conceptos elementales de orden fonético, morfológico, semántico y sintáctico en su comunicación oral y escrita."}, "indicador": {"n": "Indicador de logro 5.3", "t": "Reconoce el origen de los préstamos lingüísticos usados en su idioma."}, "prev": "../guia-31/index.html", "next": "../guia-33/index.html"};
+(function(){
+'use strict';
+var D = DATA, CLAVE = 'egv_1mad_lengua_guia_' + D.num;
+var MSG = 'En Colegio EducaGuate Virtual valoramos tu pensamiento original. Redacta tus respuestas con tus propias palabras.';
+var PA = D.practicaA.items, PB = D.practicaB.items, MINP = D.minProduccion || 50;
+
+function $(s,c){return (c||document).querySelector(s);}
+function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));}
+function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m];});}
+function glos(h){ return String(h||'').replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, function(_,t,d){ return '<span class="glosa" tabindex="0">'+t+'<span class="tip">'+d+'</span></span>'; }); }
+function palabras(t){t=(t||'').trim(); return t ? t.split(/\s+/).filter(function(w){return /[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9]/.test(w);}).length : 0;}
+function hoyISO(){ var d=new Date(); d.setMinutes(d.getMinutes()-d.getTimezoneOffset()); return d.toISOString().slice(0,10); }
+function autoAjustar(ta){ var min = ta.closest('.just') ? 70 : 120; ta.style.height='auto'; ta.style.height=Math.max(ta.scrollHeight+4, min)+'px'; }
+var ultimo = {txt:'',t:0};
+function toast(html, tipo, ms){
+  var now = Date.now(); if(html === ultimo.txt && now - ultimo.t < 1800) return; ultimo = {txt:html,t:now};
+  var z = $('#toasts'), d = document.createElement('div');
+  d.className = 'toast' + (tipo === 'error' ? ' error' : ''); d.setAttribute('role', tipo === 'error' ? 'alert' : 'status'); d.innerHTML = html;
+  z.appendChild(d); while(z.children.length > 3) z.removeChild(z.firstChild);
+  setTimeout(function(){ if(d.parentNode) d.parentNode.removeChild(d); }, ms || 4200);
+}
+
+/* ---------- Estado ---------- */
+function ordenInicial(){ var n = PB.length, a = []; for(var i=0;i<n;i++) a.push(i); var semilla = 7 + (+D.num); for(var j=n-1;j>0;j--){ semilla = (semilla*9301+49297)%233280; var r = Math.floor(semilla/233280*(j+1)); var t=a[j]; a[j]=a[r]; a[r]=t; } if(a.every(function(v,i){return v===i;})) a.reverse(); return a; }
+function vacio(){ return {guia:D.num, estudiante:{nombre:'',carne:'',grado:'Primer año Básico por Madurez',seccion:'',fecha:''}, respuestas:{}, practicas:{A:{resp:{},verificado:false,puntaje:0,max:PA.length,intentos:0}, B:{resp:{},orden:null,verificado:false,puntaje:0,max:PB.length,intentos:0}}, puntajes:{}, visto:{}, actualizado:null}; }
+var S = vacio();
+try{ var raw = localStorage.getItem(CLAVE); if(raw){ var o = JSON.parse(raw); if(o && typeof o === 'object'){ var b = vacio(); for(var k in o.estudiante||{}) b.estudiante[k] = o.estudiante[k]; b.respuestas = o.respuestas || {}; ['A','B'].forEach(function(p){ var op = (o.practicas||{})[p]; if(op) for(var k2 in op) b.practicas[p][k2] = op[k2]; }); b.visto = o.visto || {}; S = b; } } }catch(e){ S = vacio(); }
+if(D.practicaB.tipo === 'ordenar' && (!Array.isArray(S.practicas.B.orden) || S.practicas.B.orden.length !== PB.length)) S.practicas.B.orden = ordenInicial();
+var tG = null;
+function guardar(){ clearTimeout(tG); tG = setTimeout(guardarYa, 250); }
+function guardarYa(){
+  S.actualizado = new Date().toISOString();
+  var A = S.practicas.A, B = S.practicas.B;
+  S.puntajes = {A: A.verificado ? A.puntaje : null, B: B.verificado ? B.puntaje : null, total: (A.verificado && B.verificado) ? A.puntaje + B.puntaje : null, max: PA.length + PB.length};
+  try{ localStorage.setItem(CLAVE, JSON.stringify(S)); }catch(e){}
+}
+
+/* ---------- Render: encabezado, activación ---------- */
+function render(){
+  $('#marcaSub').textContent = '③ Guía Interactiva · S' + D.num + ' · Comunicación y Lenguaje L1';
+  $('#hero').innerHTML = '<span class="chip chip-o">Guía ' + D.num + '</span><h1 id="titulo">' + esc(D.titulo) + '</h1><div class="meta">' +
+    '<span class="chip">Unidad ' + esc(D.unidad) + ' · ' + esc(D.unidadNombre) + '</span><span class="chip">Semana ' + D.semana + '</span><span class="chip">Comunicación y Lenguaje L1</span><span class="chip">Primer año Básico por Madurez</span></div>' +
+    '<div class="cnb"><div><b>' + esc(D.competencia.n) + '</b>' + esc(D.competencia.t) + '</div><div><b>' + esc(D.indicador.n) + '</b>' + esc(D.indicador.t) + '</div></div>';
+  $('#act-t').textContent = 'Activación: ' + D.activacion.titulo;
+  $('#activacion').innerHTML = '<span class="etiqueta">' + esc(D.activacion.etiqueta) + '</span>' + glos(D.activacion.html) + (D.activacion.fuente ? '<div class="nota" style="font-size:.85rem">Fuente: ' + D.activacion.fuente + '</div>' : '');
+  $('#diag').innerHTML = D.diag.items.map(function(it,i){ var n = 'diag_'+(i+1); return '<div class="item" id="it-'+n+'"><div class="item-q">'+(i+1)+'. '+esc(it.t)+'</div><div class="opciones fila">'+['V','F'].map(function(v){return '<label class="op"><input type="radio" name="'+n+'" value="'+v+'" data-resp="'+n+'"> '+(v==='V'?'Verdadero':'Falso')+'</label>';}).join('')+'</div><div class="fb" id="fb-'+n+'"></div></div>'; }).join('');
+  $('#diagPregunta').textContent = D.diag.pregunta;
+  $('#modulos').innerHTML = D.modulos.map(renderModulo).join('');
+  $('#pausa').innerHTML = '<b>Pausa crítica:</b> ' + D.pausa;
+  $('#paTitulo').textContent = D.practicaA.titulo; $('#paIntro').innerHTML = D.practicaA.intro;
+  $('#pbTitulo').textContent = D.practicaB.titulo; $('#pbIntro').innerHTML = D.practicaB.intro;
+  renderPA(); renderPB();
+  $('#minProd').textContent = MINP;
+  $('#produccion').innerHTML = D.produccion.map(function(q,i){ var id='prod_'+(i+1); return '<div class="abierta"><label for="t-'+id+'" class="item-q" style="display:block">Pregunta '+(i+1)+'. '+esc(q)+'</label><textarea id="t-'+id+'" data-resp="'+id+'" data-min="'+MINP+'" placeholder="Redacta tu respuesta…"></textarea><div class="contador-p" data-contador="t-'+id+'"></div></div>'; }).join('');
+  $('#capsula').innerHTML = '<h3 style="margin-bottom:6px">Preparación para el foro de Moodle</h3><p style="margin-bottom:6px">'+D.foro.intro+'</p><ol style="margin:0 0 8px">'+D.foro.pasos.map(function(p){return '<li>'+p+'</li>';}).join('')+'</ol><p style="margin:0;font-size:.88rem"><b>Netiqueta:</b> no publiques nombres, fotografías ni datos personales de otras personas; responde con respeto al menos a dos compañeros.</p>';
+  $('#metaTabla tbody').innerHTML = D.metas.map(function(m,i){ var n='meta_'+(i+1); return '<tr id="tr-'+n+'"><td>'+esc(m)+'</td>'+['Sí','En proceso','Aún no'].map(function(v){return '<td class="c"><input type="radio" name="'+n+'" value="'+v+'" data-resp="'+n+'" aria-label="'+esc(v)+'"></td>';}).join('')+'</tr>'; }).join('');
+  var prev = $('#btnAnterior'), next = $('#btnSiguiente');
+  if(D.prev){ prev.href = D.prev; } else { prev.setAttribute('aria-disabled','true'); prev.tabIndex = -1; }
+  if(D.next){ next.href = D.next; } else { next.setAttribute('aria-disabled','true'); next.tabIndex = -1; }
+  $('#pieTxt').textContent = 'Comunicación y Lenguaje L1 · Primer año · Básico por Madurez · Guía ' + D.num + ' de 36 · Ciclo escolar 2027';
+  $('#ev-titulo').textContent = 'Evidencia de aprendizaje · Guía ' + D.num + ' · ' + D.titulo;
+  $('#ev-asig').textContent = 'Comunicación y Lenguaje L1 · Unidad ' + D.unidad + ' · Semana ' + D.semana;
+  var GL = D.glosario || [];
+  $('#glosarioBox summary').innerHTML = '📖 Glosario técnico de la semana <span class="chip">' + GL.length + ' términos</span>';
+  $('#glosarioLista').innerHTML = GL.map(function(g){ return '<div><dt>'+esc(g[0])+'</dt><dd>'+esc(g[1])+'</dd></div>'; }).join('');
+  $('#glosarioBox').hidden = !GL.length;
+  var gl = $$('#activacion .glosa, #modulos .glosa');
+  $('#glosarioPrint').innerHTML = GL.length ? '<h4 class="print-sub">Glosario técnico</h4><ul>' + GL.map(function(g){ return '<li><b>'+esc(g[0])+':</b> '+esc(g[1])+'</li>'; }).join('') + '</ul>' : gl.length ? '<h4 class="print-sub">Glosario</h4><ul>' + gl.map(function(g){ return '<li><b>'+esc(g.firstChild.textContent)+':</b> '+esc($('.tip',g).textContent)+'</li>'; }).join('') + '</ul>' : '';
+}
+
+/* ---------- Módulos ---------- */
+var TIPOS = {pestanas:'Pestañas', acordeon:'Acordeón', linea:'Paso a paso', mapa:'Mapa conceptual', tarjetas:'Tarjetas 3D', lectura:'Lectura crítica', tabla:'Tabla comparativa', datos:'Datos clave'};
+function renderModulo(m, mi){
+  var h = '<div class="modulo" id="mod-'+mi+'"><h3>Módulo '+(mi+1)+' · '+esc(m.titulo)+' <span class="tipo-m">'+TIPOS[m.tipo]+'</span></h3>' + (m.intro ? '<p class="solo-pantalla">'+m.intro+'</p>' : '');
+  if(m.tipo === 'pestanas'){
+    h += '<div class="tabs" role="tablist">' + m.tabs.map(function(t,i){ return '<button class="tab" role="tab" type="button" id="tab-'+mi+'-'+i+'" aria-controls="panel-'+mi+'-'+i+'" aria-selected="'+(i===0)+'"'+(i?' tabindex="-1"':'')+'>'+esc(t.t)+'</button>'; }).join('') + '</div><div class="teoria">' +
+      m.tabs.map(function(t,i){ return '<div class="tab-panel'+(i===0?' activo':'')+'" role="tabpanel" id="panel-'+mi+'-'+i+'" aria-labelledby="tab-'+mi+'-'+i+'"><h4 class="print-sub">'+esc(t.t)+'</h4>'+glos(t.html)+'</div>'; }).join('') + '</div>';
+  } else if(m.tipo === 'acordeon'){
+    h += '<div class="acord teoria">' + m.items.map(function(t,i){ return '<details'+(i===0?' open':'')+'><summary>'+esc(t.t)+'</summary><div class="acc-body">'+glos(t.html)+'</div></details>'; }).join('') + '</div>';
+  } else if(m.tipo === 'linea'){
+    h += '<div class="teoria"><div class="linea-pista" role="group" aria-label="Ruta paso a paso">' + m.eventos.map(function(e,i){ return '<button type="button" class="hito" data-m="'+mi+'" data-i="'+i+'"><span class="fecha">'+esc(e.f)+'</span><span class="punto"></span><span class="rot">'+esc(e.t)+'</span></button>'; }).join('') + '</div><div class="linea-panel" id="lp-'+mi+'" aria-live="polite"><b>Selecciona cada paso de la ruta.</b> <span class="contador" id="lc-'+mi+'"></span></div>' +
+      '<div class="solo-print"><ul>' + m.eventos.map(function(e){ return '<li><b>'+esc(e.f)+' · '+esc(e.t)+':</b> '+glos(e.html)+'</li>'; }).join('') + '</ul></div></div>';
+  } else if(m.tipo === 'mapa'){
+    h += '<div class="mapa-wrap teoria"><div class="mapa">' + mapaSVG(m, mi) + '</div><div class="mapa-panel" id="mp-'+mi+'" aria-live="polite"><h4>Elige un nodo</h4><p>'+esc(m.ayuda || 'Explora todos los nodos para completar el mapa.')+'</p><span class="contador" id="mc-'+mi+'"></span></div></div>' +
+      '<div class="solo-print"><ul>' + m.nodos.map(function(n){ return '<li><b>'+esc(n.n)+':</b> '+glos(n.html)+'</li>'; }).join('') + '</ul></div>';
+  } else if(m.tipo === 'tarjetas'){
+    h += '<div class="fc-grid teoria">' + m.cards.map(function(f){ return '<button type="button" class="fc" aria-pressed="false" aria-label="Tarjeta '+esc(f.n)+': presiona para girar"><div class="fc-inner"><div class="fc-cara fc-frente"><div class="ico" aria-hidden="true">'+f.ico+'</div><h3>'+esc(f.n)+'</h3><small>Toca para girar</small></div><div class="fc-cara fc-dorso"><h4>'+esc(f.n)+'</h4>'+f.html+'</div></div></button>'; }).join('') + '</div>';
+  } else if(m.tipo === 'lectura'){
+    h += '<article class="lectura teoria">' + glos(m.html) + '</article>' + (m.fuente ? '<p style="font-size:.8rem;margin-top:6px">Fuente: '+m.fuente+'</p>' : '');
+  } else if(m.tipo === 'tabla'){
+    var vals = []; m.filas.forEach(function(f){ var v = f[m.filtroCol]; if(vals.indexOf(v) < 0) vals.push(v); });
+    h += '<div class="teoria"><div class="filtros solo-pantalla" role="group" aria-label="Filtrar por '+esc(m.cols[m.filtroCol])+'"><button type="button" aria-pressed="true" data-f="*" data-m="'+mi+'">Todos</button>' + vals.map(function(v){ return '<button type="button" aria-pressed="false" data-f="'+esc(v)+'" data-m="'+mi+'">'+esc(v)+'</button>'; }).join('') + '</div><div class="tabla-wrap"><table class="tabla-c" id="tb-'+mi+'"><thead><tr>' + m.cols.map(function(c){return '<th>'+esc(c)+'</th>';}).join('') + '</tr></thead><tbody>' +
+      m.filas.map(function(f){ return '<tr data-v="'+esc(f[m.filtroCol])+'">' + f.map(function(c,ci){ return '<td>'+(ci===0?'<b>'+glos(c)+'</b>':glos(c))+'</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div></div>';
+  } else if(m.tipo === 'datos'){
+    h += '<div class="datos-grid teoria">' + m.items.map(function(d){ return '<div class="dato"><b>'+esc(d.n)+'</b>'+esc(d.t)+(d.f?'<small>Fuente: '+esc(d.f)+'</small>':'')+'</div>'; }).join('') + '</div>' + (m.nota ? '<div class="nota teoria" style="font-size:.9rem">'+m.nota+'</div>' : '');
+  }
+  return h + '</div>';
+}
+var POS = [[20,20],[640,20],[0,200],[660,200],[20,380],[640,380]];
+function mapaSVG(m, mi){
+  var cx=450, cy=230, s = '<svg viewBox="0 0 900 460" role="group" aria-label="Mapa conceptual: '+esc(m.centro)+'">';
+  m.nodos.forEach(function(n,i){ var p = POS[i]; s += '<line x1="'+cx+'" y1="'+cy+'" x2="'+(p[0]+120)+'" y2="'+(p[1]+32)+'" stroke="#1B2A4A" stroke-width="2" stroke-dasharray="6 5" opacity=".55"/>'; });
+  s += '<g><rect x="'+(cx-140)+'" y="'+(cy-44)+'" width="280" height="88" rx="18" fill="#1B2A4A"/><text x="'+cx+'" y="'+(cy-6)+'" text-anchor="middle" fill="#fff" font-weight="800" font-size="20">'+esc(m.centro)+'</text><text x="'+cx+'" y="'+(cy+20)+'" text-anchor="middle" fill="#F57C00" font-weight="700" font-size="15">'+esc(m.sub||'')+'</text></g>';
+  m.nodos.forEach(function(n,i){ var p = POS[i]; s += '<g class="nodo" tabindex="0" role="button" data-m="'+mi+'" data-i="'+i+'" aria-label="'+esc(n.n)+'"><rect x="'+p[0]+'" y="'+p[1]+'" width="240" height="64" rx="14"/><text x="'+(p[0]+120)+'" y="'+(p[1]+39)+'" text-anchor="middle" style="font-size:'+(n.n.length>17?17:22)+'px">'+esc(n.n)+'</text></g>'; });
+  return s + '</svg>';
+}
+function activarModulos(){
+  $$('.tabs').forEach(function(tl){
+    var tabs = $$('.tab', tl);
+    function act(t){ tabs.forEach(function(x){ var on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; $('#'+x.getAttribute('aria-controls')).classList.toggle('activo', on); }); }
+    tabs.forEach(function(t,i){ t.addEventListener('click', function(){ act(t); }); t.addEventListener('keydown', function(e){ var j = e.key==='ArrowRight' ? (i+1)%tabs.length : e.key==='ArrowLeft' ? (i-1+tabs.length)%tabs.length : -1; if(j>=0){ e.preventDefault(); act(tabs[j]); tabs[j].focus(); } }); });
+  });
+  $$('.fc').forEach(function(b){ b.addEventListener('click', function(){ var g = b.classList.toggle('girada'); b.setAttribute('aria-pressed', g ? 'true':'false'); }); });
+  $$('.hito').forEach(function(b){ b.addEventListener('click', function(){ verHito(+b.getAttribute('data-m'), +b.getAttribute('data-i')); }); });
+  $$('.nodo').forEach(function(g){ var f = function(){ verNodo(+g.getAttribute('data-m'), +g.getAttribute('data-i')); }; g.addEventListener('click', f); g.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); f(); } }); });
+  $$('.filtros button').forEach(function(b){ b.addEventListener('click', function(){ var mi = b.getAttribute('data-m'), v = b.getAttribute('data-f'); $$('.filtros button[data-m="'+mi+'"]').forEach(function(x){ x.setAttribute('aria-pressed', x === b); }); $$('#tb-'+mi+' tbody tr').forEach(function(tr){ tr.hidden = !(v === '*' || tr.getAttribute('data-v') === v); }); }); });
+  $$('.glosa').forEach(function(g){ var aj = function(){ var tip = $('.tip', g); tip.style.left = '0px'; var r = tip.getBoundingClientRect(), max = document.documentElement.clientWidth - 8; if(r.right > max) tip.style.left = (max - r.right) + 'px'; r = tip.getBoundingClientRect(); if(r.left < 8) tip.style.left = (parseFloat(tip.style.left) + 8 - r.left) + 'px'; }; g.addEventListener('mouseenter', aj); g.addEventListener('focus', aj); });
+  D.modulos.forEach(function(m,mi){ if(m.tipo === 'linea') pintarVisto(mi, 'hito', m.eventos.length, 'lc'); if(m.tipo === 'mapa') pintarVisto(mi, 'nodo', m.nodos.length, 'mc'); });
+}
+function marcarVisto(mi, i){ var k = 'm'+mi; S.visto[k] = S.visto[k] || []; if(S.visto[k].indexOf(i) < 0){ S.visto[k].push(i); guardar(); } }
+function pintarVisto(mi, cls, total, cid){ var v = S.visto['m'+mi] || []; $$('.'+cls+'[data-m="'+mi+'"]').forEach(function(g){ g.classList.toggle('visto', v.indexOf(+g.getAttribute('data-i')) >= 0); }); var c = $('#'+cid+'-'+mi); if(c) c.textContent = 'Explorados: ' + v.length + ' de ' + total + (v.length === total ? ' ✔' : ''); }
+function verHito(mi, i){ var e = D.modulos[mi].eventos[i]; marcarVisto(mi, i); $$('.hito[data-m="'+mi+'"]').forEach(function(b){ b.classList.toggle('activo', +b.getAttribute('data-i') === i); }); $('#lp-'+mi).innerHTML = '<h4 style="color:var(--egv-blue)">'+esc(e.f)+' · '+esc(e.t)+'</h4>'+glos(e.html)+' <span class="contador" id="lc-'+mi+'"></span>'; pintarVisto(mi, 'hito', D.modulos[mi].eventos.length, 'lc'); activarGlosas($('#lp-'+mi)); }
+function verNodo(mi, i){ var n = D.modulos[mi].nodos[i]; marcarVisto(mi, i); $$('.nodo[data-m="'+mi+'"]').forEach(function(g){ g.classList.toggle('activo', +g.getAttribute('data-i') === i); }); $('#mp-'+mi).innerHTML = '<h4>'+esc(n.n)+'</h4>'+glos(n.html)+'<span class="contador" id="mc-'+mi+'"></span>'; pintarVisto(mi, 'nodo', D.modulos[mi].nodos.length, 'mc'); activarGlosas($('#mp-'+mi)); }
+function activarGlosas(c){ $$('.glosa', c).forEach(function(g){ g.addEventListener('mouseenter', function(){}); }); }
+
+/* ---------- Práctica A ---------- */
+function renderPA(){
+  var vf = D.practicaA.tipo === 'vf';
+  if(D.practicaA.tipo === 'num'){ $('#practicaA').innerHTML = PA.map(function(it,i){ return '<div class="item" id="pa-'+i+'"><div class="item-q">Ejercicio '+(i+1)+'. '+esc(it.c)+'</div><div class="num-resp"><label for="num-pa-'+i+'">Tu respuesta'+(it.u?' ('+esc(it.u)+')':'')+':</label> <input type="text" inputmode="decimal" autocomplete="off" class="num-in" id="num-pa-'+i+'" data-pr="A" data-i="'+i+'" placeholder="'+esc(it.ph||'Ej.: 12,5 o 3/4')+'"></div><div class="fb" id="fbA-'+i+'"></div></div>'; }).join(''); return; }
+  $('#practicaA').innerHTML = PA.map(function(it,i){
+    var ops = vf ? ['Verdadero','Falso'] : it.o;
+    return '<div class="item" id="pa-'+i+'"><div class="item-q">'+(vf?'Afirmación ':'Situación ')+(i+1)+'. '+esc(it.c)+'</div><div class="opciones'+(vf?' fila':'')+'">'+
+      ops.map(function(op,j){ return '<label class="op"><input type="radio" name="pa_'+i+'" value="'+j+'" data-pr="A" data-i="'+i+'"> '+esc(op)+'</label>'; }).join('')+'</div>'+
+      (vf ? '<div class="just"><label for="t-pa_just_'+i+'">Justifica tu respuesta con al menos 12 palabras</label><textarea id="t-pa_just_'+i+'" data-resp="pa_just_'+i+'" data-min="12"></textarea><div class="contador-p" data-contador="t-pa_just_'+i+'"></div></div>' : '')+
+      '<div class="fb" id="fbA-'+i+'"></div></div>';
+  }).join('');
+}
+function numVal(s){ s=String(s==null?'':s).trim().replace(/\s+/g,'').replace(/−/g,'-').replace(/^Q/i,'').replace(/[%°]$/,'').replace(/(\d)[a-zA-ZáéíóúñÁÉÍÓÚÑµ][a-zA-ZáéíóúñÁÉÍÓÚÑµ²³⁻¹\/·*]*\.?$/,'$1'); if(!s) return NaN; if(/^-?\d+(,\d+)?$/.test(s)) s=s.replace(',','.'); var f=s.match(/^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/); if(f) return (+f[1])/(+f[2]); if(!/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return NaN; return +s; }
+function numOk(r, it){ var v = numVal(r), k = +it.k, tol = (it.tol!=null ? +it.tol : 0.01); return !isNaN(v) && Math.abs(v-k) <= tol*Math.max(1, it.rel ? Math.abs(k) : 1); }
+function okA(it, r){ return D.practicaA.tipo === 'num' ? numOk(r, it) : +r === correctaA(it); }
+function correctaA(it){ return D.practicaA.tipo === 'vf' ? (it.k === 'V' ? 0 : 1) : it.k; }
+function textoOpA(it, j){ if(D.practicaA.tipo === 'num') return String(it.ks || it.k) + (it.u ? ' '+it.u : ''); return D.practicaA.tipo === 'vf' ? ['Verdadero','Falso'][j] : it.o[j]; }
+
+/* ---------- Práctica B ---------- */
+function renderPB(){
+  if(D.practicaB.tipo === 'ordenar'){ $('#practicaB').innerHTML = '<ol class="orden-lista" id="ordenLista"></ol><div class="fb" id="fbB-orden"></div>'; pintarOrden(); return; }
+  var opts = '<option value="">Elige…</option>' + D.practicaB.categorias.map(function(d){return '<option>'+esc(d)+'</option>';}).join('');
+  $('#practicaB').innerHTML = PB.map(function(it,i){ return '<div class="item" id="pb-'+i+'"><div class="clasif"><div class="item-q" style="margin:0"><label for="sel-pb-'+i+'">'+(i+1)+'. '+esc(it.t)+'</label></div><select id="sel-pb-'+i+'" data-pr="B" data-i="'+i+'">'+opts+'</select></div><div class="fb" id="fbB-'+i+'"></div></div>'; }).join('');
+}
+function pintarOrden(){
+  var st = S.practicas.B, ord = st.orden, ul = $('#ordenLista');
+  ul.innerHTML = ord.map(function(idx,pos){ var cls = st.verificado ? (idx === pos ? ' class="bien"' : ' class="malo"') : ''; return '<li'+cls+'><span>'+esc(PB[idx].t)+'</span><button type="button" class="mv" data-mv="-1" data-p="'+pos+'" aria-label="Subir"'+(pos===0||st.verificado?' disabled':'')+'>↑</button><button type="button" class="mv" data-mv="1" data-p="'+pos+'" aria-label="Bajar"'+(pos===ord.length-1||st.verificado?' disabled':'')+'>↓</button></li>'; }).join('');
+  $$('.mv', ul).forEach(function(b){ b.addEventListener('click', function(){ var p = +b.getAttribute('data-p'), d = +b.getAttribute('data-mv'), q = p + d; var t = ord[p]; ord[p] = ord[q]; ord[q] = t; st.tocado = true; guardar(); progreso(); pintarOrden(); var nb = $$('.mv[data-p="'+q+'"][data-mv="'+d+'"]', ul)[0] || $$('.mv[data-p="'+q+'"]', ul)[0]; if(nb && !nb.disabled) nb.focus(); }); });
+}
+
+function controles(p){ return $$('[data-pr="'+p+'"]'); }
+function pintarPractica(p){
+  var st = S.practicas[p], items = p === 'A' ? PA : PB;
+  if(p === 'B' && D.practicaB.tipo === 'ordenar'){
+    pintarOrden();
+    var fb = $('#fbB-orden');
+    if(st.verificado){ fb.className = 'fb ' + (st.puntaje === PB.length ? 'ok' : 'mal'); fb.innerHTML = (st.puntaje === PB.length ? '✔ <b>¡Orden correcto!</b> ' : '✘ <b>'+st.puntaje+' de '+PB.length+' en su lugar.</b> El orden correcto es: ') + '<ol style="margin:6px 0 0">' + PB.map(function(it){ return '<li><b>'+esc(it.t)+'</b>'+(it.e?' · '+esc(it.e):'')+'</li>'; }).join('') + '</ol>'; }
+    else { fb.className = 'fb'; fb.innerHTML = ''; }
+  } else {
+    controles(p).forEach(function(c){ var i = +c.getAttribute('data-i'); if(c.type === 'radio') c.checked = String(st.resp[i]) === c.value; else c.value = st.resp[i] || ''; c.disabled = !!st.verificado; });
+    items.forEach(function(it,i){
+      var box = $('#p'+p.toLowerCase()+'-'+i), fb = $('#fb'+p+'-'+i);
+      box.classList.remove('correcto','incorrecto');
+      if(!st.verificado){ fb.className='fb'; fb.innerHTML=''; return; }
+      var r = st.resp[i], ok, cor;
+      if(p === 'A'){ ok = okA(it, r); cor = textoOpA(it, correctaA(it)); } else { ok = r === it.k; cor = it.k; }
+      box.classList.add(ok ? 'correcto' : 'incorrecto');
+      fb.className = 'fb ' + (ok ? 'ok' : 'mal');
+      fb.innerHTML = (ok ? '✔ <b>Correcto.</b> ' : '✘ <b>Incorrecto.</b> La respuesta adecuada es <b>'+esc(cor)+'</b>. ') + esc(it.e);
+    });
+    $$('#bloqueA .just textarea').forEach(function(t){ if(p === 'A') t.readOnly = !!st.verificado; });
+  }
+  actualizarSel();
+  var pj = $('#puntaje'+p), rb = $('[data-reintentar="'+p+'"]'), vb = $('[data-verificar="'+p+'"]');
+  if(st.verificado){ pj.hidden = false; pj.textContent = 'Puntaje: '+st.puntaje+' / '+st.max+' · Intento '+st.intentos; rb.hidden = false; vb.disabled = true; }
+  else { pj.hidden = true; rb.hidden = true; vb.disabled = false; }
+}
+function verificar(p){
+  var st = S.practicas[p], items = p === 'A' ? PA : PB, faltan = [];
+  $$('#bloque'+p+' .item').forEach(function(b){ b.classList.remove('egv-err'); });
+  if(p === 'B' && D.practicaB.tipo === 'ordenar'){
+    if(!st.tocado){ toast('Reordena los elementos con las flechas ↑ ↓ antes de verificar.', 'error'); $('#bloqueB').scrollIntoView({behavior:'smooth', block:'center'}); return; }
+    st.puntaje = st.orden.filter(function(v,i){ return v === i; }).length;
+  } else {
+    items.forEach(function(it,i){ if(st.resp[i] === undefined || st.resp[i] === '') faltan.push(i); else if(p === 'A' && D.practicaA.tipo === 'vf' && palabras(S.respuestas['pa_just_'+i]) < 12) faltan.push(i); });
+    if(faltan.length){
+      faltan.forEach(function(i){ $('#p'+p.toLowerCase()+'-'+i).classList.add('egv-err'); });
+      $('#p'+p.toLowerCase()+'-'+faltan[0]).scrollIntoView({behavior:'smooth', block:'center'});
+      toast('Completa todos los ítems de la Actividad '+p+' antes de verificar'+(p==='A'&&D.practicaA.tipo==='vf'?', incluida la justificación':'')+'. Faltan '+faltan.length+'.', 'error');
+      return;
+    }
+    var pts = 0; items.forEach(function(it,i){ var r = st.resp[i]; if(p === 'A' ? okA(it, r) : r === it.k) pts++; }); st.puntaje = pts;
+  }
+  st.verificado = true; st.intentos = (st.intentos||0) + 1;
+  pintarPractica(p); guardarYa(); progreso();
+  toast('Actividad '+p+': obtuviste '+st.puntaje+' de '+items.length+'. Lee la retroalimentación.' + (st.puntaje < items.length ? ' Puedes reintentar.' : ''), st.puntaje === items.length ? '' : 'error');
+}
+function reintentar(p){
+  var st = S.practicas[p]; st.verificado = false; st.puntaje = 0;
+  if(p === 'B' && D.practicaB.tipo === 'ordenar'){ st.orden = ordenInicial(); st.tocado = false; } else st.resp = {};
+  pintarPractica(p); guardarYa(); progreso();
+}
+function actualizarSel(){ $$('.op').forEach(function(l){ var i = $('input',l); l.classList.toggle('sel', !!(i && i.checked)); }); }
+
+/* ---------- Vinculación ---------- */
+function vincular(){
+  $$('[data-est]').forEach(function(el){
+    var k = el.getAttribute('data-est');
+    if(S.estudiante[k]) el.value = S.estudiante[k];
+    if(k === 'fecha' && !el.value) el.value = hoyISO();
+    if(k === 'grado' && !el.value) el.value = 'Primer año Básico por Madurez';
+    S.estudiante[k] = el.value;
+    var ev = (el.tagName === 'SELECT' || el.type === 'date') ? 'change' : 'input';
+    el.addEventListener(ev, function(){ S.estudiante[k] = el.value.trim() ? el.value : ''; quitarError(el); guardar(); progreso(); });
+    if(ev !== 'change') el.addEventListener('change', function(){ S.estudiante[k] = el.value; guardar(); progreso(); });
+  });
+  $$('[data-resp]').forEach(function(el){
+    var k = el.getAttribute('data-resp');
+    if(el.type === 'radio'){
+      el.checked = S.respuestas[k] === el.value;
+      el.addEventListener('change', function(){ if(el.checked) S.respuestas[k] = el.value; quitarError(el); actualizarSel(); if(k.indexOf('diag_') === 0) fbDiag(+k.split('_')[1]-1); guardar(); progreso(); });
+    } else {
+      el.value = S.respuestas[k] || '';
+      el.addEventListener('input', function(){ S.respuestas[k] = el.value; autoAjustar(el); contar(el); quitarError(el); guardar(); progreso(); });
+    }
+  });
+  $$('[data-pr]').forEach(function(el){
+    var p = el.getAttribute('data-pr'), i = +el.getAttribute('data-i');
+    if(el.type === 'text') el.addEventListener('input', function(){ if(S.practicas[p].verificado) return; S.practicas[p].resp[i] = el.value.trim(); var box = el.closest('.item'); if(box) box.classList.remove('egv-err'); guardar(); progreso(); });
+    el.addEventListener('change', function(){ if(S.practicas[p].verificado) return; S.practicas[p].resp[i] = el.type === 'text' ? el.value.trim() : el.value; var box = el.closest('.item'); if(box) box.classList.remove('egv-err'); actualizarSel(); guardar(); progreso(); });
+  });
+  $$('[data-verificar]').forEach(function(b){ b.addEventListener('click', function(){ verificar(b.getAttribute('data-verificar')); }); });
+  $$('[data-reintentar]').forEach(function(b){ b.addEventListener('click', function(){ reintentar(b.getAttribute('data-reintentar')); }); });
+  D.diag.items.forEach(function(_,i){ fbDiag(i); });
+  pintarPractica('A'); pintarPractica('B');
+  $$('textarea').forEach(function(t){ autoAjustar(t); contar(t); });
+}
+function fbDiag(i){
+  var n = 'diag_'+(i+1), r = S.respuestas[n], fb = $('#fb-'+n), it = D.diag.items[i];
+  if(!r){ fb.className = 'fb'; fb.innerHTML = ''; return; }
+  var ok = r === it.v; fb.className = 'fb ' + (ok ? 'ok' : 'mal');
+  fb.innerHTML = (ok ? '✔ <b>Correcto.</b> ' : '✘ <b>Revisa:</b> la afirmación es '+(it.v==='V'?'verdadera':'falsa')+'. ') + esc(it.e);
+}
+function contar(ta){ var c = $('[data-contador="'+ta.id+'"]'); if(!c) return; var n = palabras(ta.value), min = +ta.getAttribute('data-min'); c.textContent = n+' / '+min+' palabras'+(n >= min ? ' ✔ mínimo alcanzado' : ' · faltan '+(min-n)); c.classList.toggle('cumple', n >= min); }
+function quitarError(el){ el.classList.remove('egv-err'); var c = el.closest('.campo, .item, tr, .bloque-val, .abierta'); if(c) c.classList.remove('egv-err'); }
+
+/* ---------- Validación ---------- */
+function requisitos(){
+  var r = [], e = S.estudiante;
+  r.push({ok: palabras(e.nombre) >= 2, el:'#c-nombre', foco:'#f-nombre', txt:'Escribe tu nombre completo, nombres y apellidos.'});
+  r.push({ok: !!(e.carne||'').trim(), el:'#c-carne', foco:'#f-carne', txt:'Escribe tu número de carné.'});
+  r.push({ok: !!(e.grado||'').trim(), el:'#c-grado', foco:'#f-grado', txt:'Indica tu grado.'});
+  r.push({ok: !!e.seccion, el:'#c-seccion', foco:'#f-seccion', txt:'Elige tu sección.'});
+  r.push({ok: !!e.fecha, el:'#c-fecha', foco:'#f-fecha', txt:'Indica la fecha.'});
+  D.diag.items.forEach(function(_,i){ var n='diag_'+(i+1); r.push({ok: !!S.respuestas[n], el:'#it-'+n, txt:'Responde la afirmación '+(i+1)+' de la actividad diagnóstica.'}); });
+  r.push({ok: S.practicas.A.verificado, el:'#bloqueA', txt:'Resuelve y verifica la Actividad A.'});
+  r.push({ok: S.practicas.B.verificado, el:'#bloqueB', txt:'Resuelve y verifica la Actividad B.'});
+  $$('textarea[data-resp]').forEach(function(t){
+    if(t.id.indexOf('t-pa_just_') === 0) return;
+    var min = +t.getAttribute('data-min'), n = palabras(S.respuestas[t.getAttribute('data-resp')]);
+    var lab = $('label[for="'+t.id+'"]'), nom = lab ? lab.textContent.split('.')[0].split(':')[0] : 'Respuesta';
+    r.push({ok: n >= min, el:'#'+t.id, foco:'#'+t.id, txt: nom.slice(0,60)+': necesita al menos '+min+' palabras, llevas '+n+'.'});
+  });
+  D.metas.forEach(function(_,i){ var n='meta_'+(i+1); r.push({ok: !!S.respuestas[n], el:'#tr-'+n, txt:'Completa la fila '+(i+1)+' de la lista de cotejo.'}); });
+  return r;
+}
+function progreso(){ var r = requisitos(), ok = r.filter(function(x){return x.ok;}).length, pct = Math.round(ok/r.length*100); $('#progresoBarra').style.width = pct+'%'; $('#progreso').setAttribute('aria-valuenow', pct); $('#progresoTxt').textContent = 'Progreso: '+pct+' %'; return r; }
+function validar(){
+  var r = progreso(), pend = r.filter(function(x){return !x.ok;});
+  $$('.egv-err').forEach(function(x){ x.classList.remove('egv-err'); });
+  if(!pend.length) return true;
+  pend.forEach(function(p){ var el = $(p.el); if(el) el.classList.add('egv-err'); });
+  var pri = $(pend[0].el);
+  if(pri){ pri.scrollIntoView({behavior:'smooth', block:'center'}); if(pend[0].foco){ var f = $(pend[0].foco); if(f) setTimeout(function(){ try{ f.focus({preventScroll:true}); }catch(x){ f.focus(); } }, 450); } }
+  toast('<b>Aún no puedes descargar la evidencia.</b> Te faltan '+pend.length+' elemento'+(pend.length>1?'s':'')+', marcados en rojo:<ul>'+pend.slice(0,6).map(function(p){return '<li>'+esc(p.txt)+'</li>';}).join('')+(pend.length>6?'<li>…y '+(pend.length-6)+' más.</li>':'')+'</ul>', 'error', 7500);
+  return false;
+}
+
+/* ---------- Evidencia ---------- */
+function prepararEvidencia(){
+  var e = S.estudiante, ff = e.fecha;
+  try{ if(e.fecha){ var p = e.fecha.split('-'); ff = new Date(+p[0], +p[1]-1, +p[2]).toLocaleDateString('es-GT', {day:'numeric', month:'long', year:'numeric'}); } }catch(x){}
+  $('#ev-nombre').textContent = e.nombre || '—'; $('#ev-carne').textContent = e.carne || '—';
+  $('#ev-grado').textContent = (e.grado || '—') + ' · Sección ' + (e.seccion || '—'); $('#ev-fecha').textContent = ff || '—';
+  $('#ev-generada').textContent = new Date().toLocaleString('es-GT', {day:'numeric', month:'long', year:'numeric', hour:'2-digit', minute:'2-digit'});
+  var A = S.practicas.A, B = S.practicas.B, tot = (A.verificado?A.puntaje:0) + (B.verificado?B.puntaje:0), max = PA.length + PB.length;
+  $('#ev-puntaje').textContent = 'Actividad A: '+(A.verificado ? A.puntaje+' / '+A.max+', intento '+A.intentos : 'sin verificar')+' · Actividad B: '+(B.verificado ? B.puntaje+' / '+B.max+', intento '+B.intentos : 'sin verificar')+' · Total: '+tot+' / '+max+' = '+Math.round(tot/max*100)+' %';
+  var pend = requisitos().filter(function(x){return !x.ok;}).length;
+  $('#ev-estado').innerHTML = pend ? '<span class="sello pend">Evidencia incompleta: faltan '+pend+' elementos</span>' : '<span class="sello">Guía completa y validada</span>';
+  var h = '<h3>Actividad diagnóstica</h3><ol>' + D.diag.items.map(function(d,i){ var r = S.respuestas['diag_'+(i+1)]; return '<li>'+esc(d.t)+' <b>Respuesta:</b> '+(r ? (r==='V'?'Verdadero':'Falso')+(r===d.v?' ✔':' ✘') : '—')+'</li>'; }).join('') + '</ol>';
+  h += '<p><b>'+esc(D.diag.pregunta)+'</b></p><div class="resp">'+esc(S.respuestas.diag_texto || '—')+'</div>';
+  h += '<h3>Práctica · Actividad A</h3><ol>' + PA.map(function(it,i){ var r = A.resp[i], num = D.practicaA.tipo === 'num', t = (r!==undefined && r!=='') ? (num ? r : textoOpA(it, +r)) : '—', c = correctaA(it); return '<li>'+esc(it.c)+' <b>Respuesta:</b> '+esc(t)+(A.verificado ? (okA(it, r)?' ✔':' ✘ · correcta: '+esc(textoOpA(it,c))) : '')+(D.practicaA.tipo==='vf' ? '<div class="resp">Justificación: '+esc(S.respuestas['pa_just_'+i] || '—')+'</div>' : '')+'</li>'; }).join('') + '</ol>';
+  if(D.practicaB.tipo === 'ordenar') h += '<h3>Práctica · Actividad B</h3><p>Orden propuesto por el estudiante:</p><ol>' + B.orden.map(function(idx,pos){ return '<li>'+esc(PB[idx].t)+(B.verificado ? (idx===pos?' ✔':' ✘') : '')+'</li>'; }).join('') + '</ol>';
+  else h += '<h3>Práctica · Actividad B</h3><ol>' + PB.map(function(it,i){ var r = B.resp[i] || '—'; return '<li>'+esc(it.t)+' <b>Respuesta:</b> '+esc(r)+(B.verificado ? (r===it.k?' ✔':' ✘ · correcta: '+esc(it.k)) : '')+'</li>'; }).join('') + '</ol>';
+  h += '<h3>Producción</h3>' + D.produccion.map(function(q,i){ var t = S.respuestas['prod_'+(i+1)] || ''; return '<p><b>Pregunta '+(i+1)+'.</b> '+esc(q)+' <i>· '+palabras(t)+' palabras</i></p><div class="resp">'+esc(t || '—')+'</div>'; }).join('');
+  h += '<p><b>Borrador para el foro</b> <i>· '+palabras(S.respuestas.foro)+' palabras</i></p><div class="resp">'+esc(S.respuestas.foro || '—')+'</div>';
+  h += '<h3>Lista de cotejo metacognitiva</h3><ol>' + D.metas.map(function(m,i){ return '<li>'+esc(m)+' <b>'+esc(S.respuestas['meta_'+(i+1)] || '—')+'</b></li>'; }).join('') + '</ol>';
+  h += '<p class="salto" style="font-size:9pt;color:#555">A continuación se incluye el contenido de la guía estudiado.</p>';
+  $('#ev-registro').innerHTML = h;
+}
+var acordAbiertos = [];
+window.addEventListener('beforeprint', function(){ prepararEvidencia(); acordAbiertos = $$('.acord details').map(function(d){ var o = d.open; d.open = true; return o; }); });
+window.addEventListener('afterprint', function(){ $$('.acord details').forEach(function(d,i){ d.open = acordAbiertos[i]; }); });
+
+/* ---------- Pantalla completa ---------- */
+function enFS(){ return !!(document.fullscreenElement || document.webkitFullscreenElement); }
+function etiquetaFS(on){ $('#btnFSTxt').textContent = on ? 'Salir de Pantalla Completa' : 'Modo Pantalla Completa'; $('#btnFS').setAttribute('aria-pressed', on ? 'true':'false'); }
+function pseudoFS(on){ document.body.classList.toggle('pseudo-fs', on); etiquetaFS(on); if(on) toast('Tu navegador o Moodle no permite la pantalla completa real aquí; activamos el modo de lectura ampliada.'); }
+
+/* ---------- Inicio ---------- */
+render(); activarModulos(); vincular(); guardarYa(); progreso();
+
+$('#btnFS').addEventListener('click', function(){
+  if(document.body.classList.contains('pseudo-fs')){ pseudoFS(false); return; }
+  if(enFS()){ (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+  var el = document.documentElement, req = el.requestFullscreen || el.webkitRequestFullscreen;
+  if(!req || !(document.fullscreenEnabled || document.webkitFullscreenEnabled)){ pseudoFS(true); return; }
+  try{ var pr = req.call(el); if(pr && pr.catch) pr.catch(function(){ pseudoFS(true); }); }catch(x){ pseudoFS(true); }
+});
+['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){ document.addEventListener(ev, function(){ etiquetaFS(enFS()); }); });
+['copy','cut','paste','contextmenu','drop'].forEach(function(t){ document.addEventListener(t, function(e){ e.preventDefault(); toast(MSG); }, true); });
+document.addEventListener('dragstart', function(e){ e.preventDefault(); }, true);
+document.addEventListener('keydown', function(e){ var k = (e.key||'').toLowerCase(); if((e.ctrlKey||e.metaKey) && ['c','v','x','u'].indexOf(k) >= 0){ e.preventDefault(); e.stopPropagation(); toast(MSG); } if(e.shiftKey && k === 'insert'){ e.preventDefault(); toast(MSG); } }, true);
+$('#btnPDF').addEventListener('click', function(){ if(!validar()) return; guardarYa(); prepararEvidencia(); toast('Todo está completo. En la ventana de impresión elige «Guardar como PDF» y sube el archivo a Moodle.'); setTimeout(function(){ window.print(); }, 350); });
+var modal = $('#modal');
+$('#btnReiniciar').addEventListener('click', function(){ modal.classList.add('abierto'); $('#modalNo').focus(); });
+$('#modalNo').addEventListener('click', function(){ modal.classList.remove('abierto'); });
+modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('abierto'); });
+document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('abierto'); });
+$('#modalSi').addEventListener('click', function(){ try{ localStorage.removeItem(CLAVE); }catch(x){} location.reload(); });
+$$('.pie-nav a').forEach(function(a){ a.addEventListener('click', function(e){ if(a.getAttribute('aria-disabled') === 'true') e.preventDefault(); }); });
+window.addEventListener('resize', function(){ $$('textarea').forEach(autoAjustar); });
+})();
+</script>
+</body>
+</html>

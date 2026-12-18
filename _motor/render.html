@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Render de cápsulas · Comunicación L1 Madurez</title>
+<style>body{font-family:system-ui;margin:20px;color:#1B2A4A}#estado{font-size:20px;font-weight:700}</style></head>
+<body><div id="estado">Cargando…</div>
+<script src="video-motor.js"></script><script src="video-sonidos.js"></script><script src="video-psico.js"></script>
+<script>
+// Uso: render.html?s=01 (renderiza y guarda capsula-01/video.mp4) · render.html?s=01&vista=1 (cuadrícula de escenas) · &p=0.5 para otro instante
+const q = new URLSearchParams(location.search), S = q.get('s') || '01', est = document.getElementById('estado');
+const sc = document.createElement('script'); sc.src = 'videos/s' + S + '/escenas.js';
+sc.onload = async () => {
+  // Póster: la portada completa
+  const U = EAVM.U, pc = document.createElement('canvas'); pc.width = U.W; pc.height = U.H; const cc = pc.getContext('2d');
+  U.frame(cc, EAV_CFG.titulos[0]); EAV_CFG.escenas[0](cc, 1, 0.6, U); U.subs(cc, EAV_CFG.subs[0], 1);
+  const pj = await new Promise(r => pc.toBlob(r, 'image/jpeg', .88));
+  if(q.get('poster') || !q.get('vista')) await fetch('/guardar?s=' + S + '&f=poster.jpg', {method: 'POST', body: pj});
+  if(q.get('poster')){ est.textContent = 'Póster guardado S' + S; return; }
+  if(q.get('vista')){ est.textContent = 'Vista de escenas · S' + S; EAVM.preview(document.body, q.get('p') ? +q.get('p') : null); return; }
+  const n = EAV_CFG.escenas.length, files = {};
+  for(let i = 1; i <= n; i++){ const k = 'n' + String(i).padStart(2, '0') + '.wav'; files[k.replace('.wav', '') + '.wav'] = await (await fetch('videos/s' + S + '/' + k)).blob(); }
+  est.textContent = 'Renderizando S' + S + '…'; window.__fin = false;
+  const blob = await EAVM.offline(files, f => est.textContent = 'Renderizando S' + S + '… ' + Math.round(f * 100) + ' %');
+  const r = await fetch('/guardar?s=' + S, {method: 'POST', body: blob});
+  est.textContent = 'Listo S' + S + ': ' + (blob.size / 1048576).toFixed(1) + ' MB · ' + (await r.text()); window.__fin = true;
+};
+document.body.appendChild(sc);
+</script></body></html>

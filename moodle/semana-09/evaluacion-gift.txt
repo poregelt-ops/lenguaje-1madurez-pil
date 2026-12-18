@@ -1,0 +1,111 @@
+// Evaluación Unidad I · Prueba objetiva · S09 · Comunicación y Lenguaje L1 · Primer año · Básico por Madurez
+// Formato GIFT para importar en el banco de preguntas de Moodle. 20 preguntas, 1 punto cada una, un solo intento. Vale 20 puntos (valor provisional).
+$CATEGORY: $course$/top/Comunicacion L1 1 Madurez/S09 Evaluación Unidad I · Prueba objetiva
+
+::S09-P1::En el proceso comunicativo, ¿cómo se llama quien recibe e interpreta el mensaje? {
+=Receptor#Correcto.
+~Emisor#El emisor elabora y envía el mensaje.
+~Canal#El canal es el medio por el que viaja el mensaje.
+}
+
+::S09-P2::Decir «¿me escuchas?» al iniciar una videollamada cumple principalmente la función… {
+~Referencial#La referencial informa sobre hechos.
+=Fática#Correcto\: comprueba que el canal funcione.
+~Poética#La poética cuida la belleza del mensaje.
+}
+
+::S09-P3::Un anuncio que dice «¡Compra hoy!» tiene función predominante… {
+~Emotiva#La emotiva expresa sentimientos del emisor.
+~Referencial#La referencial informa.
+=Apelativa#Correcto\: busca que el receptor actúe.
+}
+
+::S09-P4::El tono, el volumen y las pausas forman parte de los elementos paralingüísticos.{TRUE#Incorrecto\: son elementos paralingüísticos de la voz.#Correcto.}
+
+::S09-P5::Hablar demasiado rápido y sin pausas perjudica principalmente… {
+=La claridad del mensaje#Correcto.
+~El color de la voz#El timbre no depende de la velocidad.
+~La ortografía#La ortografía es escrita.
+}
+
+::S09-P6::En un argumento, la idea que se defiende se llama… {
+~Premisa#Las premisas son las razones que la apoyan.
+=Tesis#Correcto.
+~Conclusión#La conclusión se deduce de las premisas.
+}
+
+::S09-P7::¿Qué palabra introduce habitualmente una conclusión? {
+~Porque#Introduce una razón.
+~Ya que#También introduce una razón.
+=Por lo tanto#Correcto.
+}
+
+::S09-P8::Argumentar es lo mismo que discutir para ganar.{FALSE#Incorrecto\: argumentar busca convencer con razones y, a veces, llegar a consensos.#Correcto\: argumentar es dar razones y escuchar al otro.}
+
+::S09-P9::Decir «Según la doctora del puesto de salud, caminar media hora protege el corazón» es una… {
+=Cita de autoridad#Correcto.
+~Analogía#La analogía compara.
+~Pregunta retórica#La retórica no espera respuesta.
+}
+
+::S09-P10::«Estudiar sin repasar es como regar una planta una sola vez» es una… {
+~Cita de autoridad#Esta cita a una persona experta.
+=Analogía#Correcto.
+~Objeción#La objeción plantea una duda.
+}
+
+::S09-P11::«Todos lo comparten, así que debe ser verdad» es la falacia de… {
+~Ataque a la persona#Esa critica a quien habla.
+~Falso dilema#Esa presenta solo dos opciones.
+=Apelación a la mayoría#Correcto.
+}
+
+::S09-P12::«O estás conmigo o estás contra mí» es un… {
+=Falso dilema#Correcto.
+~Hombre de paja#Esa deforma lo que dijo el otro.
+~Argumento sólido#Reduce a dos opciones cuando hay más.
+}
+
+::S09-P13::Una pregunta que se responde con sí, no o un dato breve es… {
+~Abierta#La abierta invita a explicar.
+=Cerrada#Correcto.
+~Retórica#La retórica no espera respuesta.
+}
+
+::S09-P14::En una entrevista, agradecer y resumir corresponde a la fase de… {
+~Preparación#En esa se define el objetivo y las preguntas.
+~Desarrollo#En ese se pregunta y se escucha.
+=Cierre#Correcto.
+}
+
+::S09-P15::El moderador de una mesa redonda decide quién tiene la razón.{FALSE#Incorrecto\: el moderador se mantiene neutral.#Correcto\: reparte la palabra y cuida el tiempo.}
+
+::S09-P16::La técnica en la que el público opina después de una exposición se llama… {
+=Foro#Correcto.
+~Panel#En el panel dialogan expertos.
+~Simposio#En el simposio hay exposiciones breves.
+}
+
+::S09-P17::El lenguaje que usa gestos, imágenes y colores es el… {
+~Verbal#El verbal usa palabras.
+=No verbal#Correcto.
+~Oral#El oral se habla.
+}
+
+::S09-P18::El humo que indica que hay fuego es un… {
+~Símbolo#El símbolo representa una idea por convención.
+~Señal de alto#Una señal ordena una acción.
+=Signo#Correcto\: indica algo sin haber sido creado para comunicar.
+}
+
+::S09-P19::Un semáforo en rojo es una… {
+=Señal#Correcto\: indica detenerse.
+~Metáfora#Es una figura literaria.
+~Carta#Es un texto escrito.
+}
+
+::S09-P20::Antes de usar un código de otra cultura, lo más adecuado es… {
+=Observar y preguntar con respeto#Correcto.
+~Burlarse para ver la reacción#La burla es irrespetuosa.
+~Usarlo como disfraz#Los símbolos sagrados no son disfraces.
+}

@@ -1,0 +1,119 @@
+// Evaluación Final · Prueba integradora de Comunicación y Lenguaje L1 · S36 · Comunicación y Lenguaje L1 · Primer año · Básico por Madurez
+// Formato GIFT para importar en el banco de preguntas de Moodle. 20 preguntas, 1 punto cada una, un solo intento. Vale 20 puntos (valor provisional).
+$CATEGORY: $course$/top/Comunicacion L1 1 Madurez/S36 Evaluación Final · Prueba integradora de Comunicación y Lenguaje L1
+
+::S36-P1::En una argumentación, la idea que se defiende se llama… {
+=tesis#Correcto.
+~título#No es la idea defendida.
+~conclusión final únicamente#La tesis se plantea desde el inicio.
+}
+
+::S36-P2::Decir «tú no sabes nada, así que tu opinión no vale» es una falacia… {
+~de autoridad#No apela a una autoridad.
+=ad hominem#Correcto\: ataca a la persona.
+~de generalización#No generaliza.
+}
+
+::S36-P3::Los signos que representan algo por convención social se llaman… {
+~señales naturales#No son naturales.
+~ruidos#No son ruidos.
+=símbolos#Correcto.
+}
+
+::S36-P4::Anticipar de qué tratará un texto antes de leerlo es… {
+=predecir#Correcto.
+~resumir#Se resume después de leer.
+~memorizar#No es memorizar.
+}
+
+::S36-P5::Opinar con razones sobre lo que dice un texto corresponde al nivel… {
+=argumentativo#Correcto.
+~literal#El literal identifica datos escritos.
+~inferencial únicamente#Es distinto.
+}
+
+::S36-P6::Los tres géneros literarios son… {
+~noticia, crónica y reportaje#Son géneros periodísticos.
+~informe, carta y aviso#Son textos funcionales.
+=lírico, narrativo y dramático#Correcto.
+}
+
+::S36-P7::La tradición oral es… {
+=literatura que se transmite hablando#Correcto.
+~solo literatura escrita#No necesita escritura.
+~un género periodístico#No lo es.
+}
+
+::S36-P8::En el proceso de redacción, decidir intención, lector y tono es parte de la… {
+~revisión#La revisión corrige.
+=planificación#Correcto.
+~publicación#Viene al final.
+}
+
+::S36-P9::Elige la frase con concordancia correcta\: {
+~Las mochilas azul#El adjetivo no concuerda.
+~Los mochilas azules#El artículo no concuerda.
+=Las mochilas azules#Correcto.
+}
+
+::S36-P10::Tras el saludo de una carta formal se escribe… {
+=dos puntos#Correcto.
+~coma y punto#No corresponde.
+~puntos suspensivos#No corresponde.
+}
+
+::S36-P11::¿Cuál está bien escrita? {
+=Viaje#Correcto.
+~Biaje#Se escribe con v.
+~Viage#Termina en -aje.
+}
+
+::S36-P12::Las palabras esdrújulas… {
+=siempre llevan tilde#Correcto.
+~nunca llevan tilde#Siempre la llevan.
+~solo la llevan si terminan en n#Siempre la llevan.
+}
+
+::S36-P13::En «Yo ___ la respuesta», la forma correcta es… {
+~se#Es pronombre.
+=sé#Correcto\: verbo saber.
+~sè#No existe.
+}
+
+::S36-P14::Las categorías gramaticales invariables son… {
+=adverbio, preposición, conjunción e interjección#Correcto.
+~sustantivo, adjetivo y verbo#Son variables.
+~artículo y pronombre#Son variables.
+}
+
+::S36-P15::Estudiar cómo se combinan las palabras en sintagmas es del nivel… {
+~fonológico#Estudia los sonidos.
+~semántico#Estudia el significado.
+=sintáctico#Correcto.
+}
+
+::S36-P16::«Sacacorchos» se forma por… {
+=composición#Correcto.
+~derivación#No es derivación.
+~parasíntesis#No es parasíntesis.
+}
+
+::S36-P17::«Chocolate» es una palabra que el español tomó del… {
+~inglés#Es del náhuatl.
+=náhuatl#Correcto.
+~árabe#Es del náhuatl.
+}
+
+::S36-P18::La ficha que registra los datos de un periódico es la… {
+~bibliográfica#Registra libros.
+~de resumen#Resume ideas.
+=hemerográfica#Correcto.
+}
+
+::S36-P19::La parte de un informe que lista las fuentes consultadas es la… {
+=bibliografía#Correcto.
+~introducción#Presenta el tema.
+~carátula#Es la primera página.
+}
+
+::S36-P20::Parafrasear exige citar la fuente aunque se usen palabras propias.{TRUE#Incorrecto\: las ideas ajenas siempre se citan.#Correcto.}

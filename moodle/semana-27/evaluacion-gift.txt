@@ -1,0 +1,115 @@
+// Evaluación Unidad III · Prueba normativa · S27 · Comunicación y Lenguaje L1 · Primer año · Básico por Madurez
+// Formato GIFT para importar en el banco de preguntas de Moodle. 20 preguntas, 1 punto cada una, un solo intento. Vale 20 puntos (valor provisional).
+$CATEGORY: $course$/top/Comunicacion L1 1 Madurez/S27 Evaluación Unidad III · Prueba normativa
+
+::S27-P1::¿Cuál es la primera etapa del proceso de redacción? {
+=Planificación#Correcto.
+~Revisión#Es la última etapa.
+~Escritura#Es la tercera etapa.
+}
+
+::S27-P2::Elegir el tono, el lector y la intención ocurre en la… {
+~revisión#La revisión corrige el texto.
+=planificación#Correcto.
+~escritura#La escritura redacta el borrador.
+}
+
+::S27-P3::La coherencia de un texto se refiere a que… {
+~las palabras estén en negrita#No tiene que ver con el formato.
+~todas las oraciones sean largas#No depende de la longitud.
+=las ideas tienen sentido y orden#Correcto.
+}
+
+::S27-P4::Elige la frase con concordancia correcta\: {
+=Las guías nuevas#Correcto.
+~Las guías nuevo#El adjetivo no concuerda.
+~Los guías nuevas#El artículo no concuerda.
+}
+
+::S27-P5::Elige la frase bien puntuada\: {
+~Ana ven, aquí.#La coma está mal ubicada.
+=Ana, ven aquí.#Correcto\: el vocativo va con coma.
+~Ana; ven aquí.#No corresponde punto y coma.
+}
+
+::S27-P6::Tras el saludo de una carta formal se escribe… {
+~punto y coma#No corresponde.
+~puntos suspensivos#No corresponde.
+=dos puntos#Correcto.
+}
+
+::S27-P7::Los signos de interrogación y exclamación en español… {
+=se escriben en pareja#Correcto\: se abren y se cierran.
+~solo se escriben al final#En español se abren también.
+~no se usan#Sí se usan.
+}
+
+::S27-P8::En un diálogo, la raya (—) sirve para… {
+~separar sílabas#Eso lo hace el guion.
+=marcar la intervención de cada hablante#Correcto.
+~agrupar elementos#Eso lo hacen las llaves.
+}
+
+::S27-P9::Se escribe con b la terminación del pretérito imperfecto… {
+~-ava (cantava)#No se escribe con v.
+~-abba#No existe.
+=-aba (cantaba)#Correcto.
+}
+
+::S27-P10::¿Cuál está bien escrita? {
+=Viaje#Correcto\: terminación -aje.
+~Biaje#Se escribe con v.
+~Viage#Termina en -aje.
+}
+
+::S27-P11::¿Cuál está bien escrita? {
+=Hueso#Correcto\: hue- con hache.
+~Ueso#Falta la hache.
+~Jueso#No lleva jota.
+}
+
+::S27-P12::El plural de «luz» es… {
+~luzes#La z cambia a c.
+=luces#Correcto\: la z cambia a c.
+~lúces#No lleva tilde.
+}
+
+::S27-P13::Entre vocales, el sonido fuerte de la r se escribe… {
+~r#Entre vocales suena suave.
+~rrr#No existe.
+=rr#Correcto\: perro.
+}
+
+::S27-P14::«Árbol» lleva tilde porque es una palabra… {
+=grave que no termina en n, s ni vocal#Correcto.
+~aguda terminada en vocal#No es aguda.
+~esdrújula#No es esdrújula.
+}
+
+::S27-P15::Las palabras esdrújulas… {
+=siempre llevan tilde#Correcto.
+~nunca llevan tilde#Siempre la llevan.
+~solo la llevan si terminan en n#Siempre la llevan.
+}
+
+::S27-P16::¿Cuál es un hiato con tilde? {
+~cielo#Es un diptongo.
+=día#Correcto\: dí-a.
+~aire#Es un diptongo.
+}
+
+::S27-P17::En «Yo ___ la respuesta», la palabra correcta es… {
+~se#Es pronombre.
+~sè#No existe.
+=sé#Correcto\: verbo saber.
+}
+
+::S27-P18::En «¿___ vienes?», la forma correcta es… {
+=Cuándo#Correcto\: interrogativo con tilde.
+~Cuando#Sin tilde no es interrogativo.
+~Cuandó#La tilde no va ahí.
+}
+
+::S27-P19::La revisión de un texto solo consiste en corregir la ortografía.{FALSE#Incorrecto\: la revisión incluye sentido, enlaces, puntuación, grafías y tildes.#Correcto\: también se revisan el sentido y los enlaces.}
+
+::S27-P20::Los verbos terminados en -ger y -gir se escriben con ge, con excepciones como tejer y crujir.{TRUE#Incorrecto\: la regla es correcta.#Correcto.}

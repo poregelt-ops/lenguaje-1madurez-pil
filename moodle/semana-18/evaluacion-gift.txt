@@ -1,0 +1,115 @@
+// Evaluación Unidad II · Prueba de comprensión lectora · S18 · Comunicación y Lenguaje L1 · Primer año · Básico por Madurez
+// Formato GIFT para importar en el banco de preguntas de Moodle. 20 preguntas, 1 punto cada una, un solo intento. Vale 20 puntos (valor provisional).
+$CATEGORY: $course$/top/Comunicacion L1 1 Madurez/S18 Evaluación Unidad II · Prueba de comprensión lectora
+
+::S18-P1::Lee el texto\: «El mercado de la colonia abrirá desde las seis de la mañana, en lugar de las ocho, a partir de la próxima semana. La alcaldía explicó que cambió el horario porque muchos comerciantes llegan temprano para recibir sus productos. Algunos vecinos temen que el ruido afecte su descanso. La alcaldía aseguró que revisará el cambio después de un mes.» Pregunta\: ¿A partir de cuándo abrirá el mercado desde las seis de la mañana? {
+=A partir de la próxima semana#Correcto\: dato literal.
+~A partir del próximo mes#El texto dice «la próxima semana».
+~Desde hoy#El texto dice que será desde la próxima semana.
+}
+
+::S18-P2::Lee el texto\: «El mercado de la colonia abrirá desde las seis de la mañana, en lugar de las ocho, a partir de la próxima semana. La alcaldía explicó que cambió el horario porque muchos comerciantes llegan temprano para recibir sus productos. Algunos vecinos temen que el ruido afecte su descanso. La alcaldía aseguró que revisará el cambio después de un mes.» Pregunta\: ¿Qué idea expresa mejor el tema principal del texto? {
+~La historia del mercado#No se cuenta la historia del mercado.
+=El cambio de horario del mercado y sus razones#Correcto.
+~Las ventas del mercado#No se hablan de ventas.
+}
+
+::S18-P3::Lee el texto\: «El mercado de la colonia abrirá desde las seis de la mañana, en lugar de las ocho, a partir de la próxima semana. La alcaldía explicó que cambió el horario porque muchos comerciantes llegan temprano para recibir sus productos. Algunos vecinos temen que el ruido afecte su descanso. La alcaldía aseguró que revisará el cambio después de un mes.» Pregunta\: Una inferencia razonable a partir del texto es que… {
+~El mercado cerrará definitivamente#El texto no dice eso.
+~Nadie vive cerca del mercado#Algunos vecinos opinan, por lo que hay vecinos.
+=La alcaldía está dispuesta a revisar la medida#Correcto\: dice que revisará el cambio después de un mes.
+}
+
+::S18-P4::Lee el texto\: «El mercado de la colonia abrirá desde las seis de la mañana, en lugar de las ocho, a partir de la próxima semana. La alcaldía explicó que cambió el horario porque muchos comerciantes llegan temprano para recibir sus productos. Algunos vecinos temen que el ruido afecte su descanso. La alcaldía aseguró que revisará el cambio después de un mes.» Pregunta\: ¿Cuál de las siguientes frases es un juicio valorativo con razón? {
+=Creo que el cambio es razonable porque ayuda a los comerciantes, aunque debe cuidarse el descanso de los vecinos#Correcto\: valora con razones.
+~El mercado es bonito#Es una opinión sin razones.
+~Abrirá a las seis#Es un dato, no una valoración.
+}
+
+::S18-P5::Lee el texto\: «El agua canta en la piedra / y la montaña la escucha; / yo, sentado en la orilla, / aprendo a ser como ella.» Pregunta\: ¿A qué género literario pertenece el texto? {
+~Narrativo#No cuenta una historia con narrador y personajes.
+=Lírico#Correcto\: expresa un sentimiento en verso.
+~Dramático#No está escrito para representarse.
+}
+
+::S18-P6::Lee el texto\: «El agua canta en la piedra / y la montaña la escucha; / yo, sentado en la orilla, / aprendo a ser como ella.» Pregunta\: «El agua canta en la piedra» es un ejemplo de… {
+~Hipérbole#No exagera.
+~Comparación#No usa «como» para comparar.
+=Personificación#Correcto\: el agua «canta» como una persona.
+}
+
+::S18-P7::Lee el texto\: «El agua canta en la piedra / y la montaña la escucha; / yo, sentado en la orilla, / aprendo a ser como ella.» Pregunta\: ¿Cuál es el tema del poema? {
+=La naturaleza y lo que enseña#Correcto.
+~Un viaje en bus#No habla de un viaje.
+~Un informe de ventas#No es un informe.
+}
+
+::S18-P8::Lee el texto\: «Marta llegó a la estación a las cinco. Primero compró su boleto; después buscó un asiento junto a la ventana. Al final, cuando el bus arrancó, se dio cuenta de que había olvidado su bolsa en la sala de espera.» Pregunta\: ¿Qué hizo Marta después de comprar su boleto? {
+~Olvidó su bolsa#Eso ocurrió al final.
+=Buscó un asiento junto a la ventana#Correcto\: secuencia de eventos.
+~Llegó a la estación#Eso ocurrió antes de comprar el boleto.
+}
+
+::S18-P9::Lee el texto\: «Marta llegó a la estación a las cinco. Primero compró su boleto; después buscó un asiento junto a la ventana. Al final, cuando el bus arrancó, se dio cuenta de que había olvidado su bolsa en la sala de espera.» Pregunta\: Es probable que Marta, al darse cuenta de que olvidó su bolsa, se sienta… {
+~Muy tranquila#No hay pistas de tranquilidad.
+~Aburrida#No hay pistas de aburrimiento.
+=Preocupada#Correcto\: es una inferencia razonable.
+}
+
+::S18-P10::Lee el texto\: «Marta llegó a la estación a las cinco. Primero compró su boleto; después buscó un asiento junto a la ventana. Al final, cuando el bus arrancó, se dio cuenta de que había olvidado su bolsa en la sala de espera.» Pregunta\: ¿A qué género pertenece el texto? {
+=Narrativo#Correcto\: tiene narrador y personaje.
+~Lírico#No expresa un sentimiento en verso.
+~Dramático#No está en diálogos.
+}
+
+::S18-P11::Lee el texto\: «Informe de lectura, abril. De 30 estudiantes, 24 completaron el cuestionario (80 por ciento). La causa principal de no completarlo fue la falta de conexión a internet. Se recomienda entregar versiones impresas.» Pregunta\: ¿Qué tipo de texto es? {
+=Informe#Correcto\: presenta datos y resultados.
+~Poema#No busca belleza.
+~Reseña#No valora una obra.
+}
+
+::S18-P12::Lee el texto\: «Informe de lectura, abril. De 30 estudiantes, 24 completaron el cuestionario (80 por ciento). La causa principal de no completarlo fue la falta de conexión a internet. Se recomienda entregar versiones impresas.» Pregunta\: ¿Qué porcentaje de estudiantes completó el cuestionario? {
+~24 por ciento#24 es el número de estudiantes.
+=80 por ciento#Correcto\: dato literal.
+~30 por ciento#30 es el total de estudiantes.
+}
+
+::S18-P13::Lee el texto\: «Informe de lectura, abril. De 30 estudiantes, 24 completaron el cuestionario (80 por ciento). La causa principal de no completarlo fue la falta de conexión a internet. Se recomienda entregar versiones impresas.» Pregunta\: ¿Cuál fue la principal causa de que no lo completaran? {
+~La falta de tiempo#El texto no lo dice.
+~La dificultad del cuestionario#El texto no lo dice.
+=La falta de conexión a internet#Correcto.
+}
+
+::S18-P14::Anticipar de qué tratará un texto antes de leerlo, a partir del título y las imágenes, se llama… {
+=Predicción#Correcto.
+~Síntesis#La síntesis resume después de leer.
+~Regresión#La regresión es volver atrás al leer.
+}
+
+::S18-P15::La idea principal de un texto es… {
+~El título del texto#El título no siempre expresa la idea principal.
+=Lo más importante que dice sobre el tema#Correcto.
+~Un ejemplo que apoya el texto#Eso es una idea secundaria.
+}
+
+::S18-P16::Opinar con razones sobre lo que dice un texto corresponde al nivel… {
+~Literal#El literal localiza datos escritos.
+~Ortográfico#No es un nivel de comprensión.
+=Argumentativo#Correcto.
+}
+
+::S18-P17::Un texto que resume y valora una obra es una… {
+=Reseña#Correcto.
+~Descripción científica#Esta explica un fenómeno.
+~Acotación#Es una indicación teatral.
+}
+
+::S18-P18::El Popol Vuh pertenece a la época… {
+=Prehispánica#Correcto\: recoge una tradición anterior a la colonia.
+~Contemporánea#No es del siglo XX.
+~Colonial#Recoge una tradición anterior.
+}
+
+::S18-P19::La tradición oral, aunque no esté escrita, es literatura.{TRUE#Incorrecto\: la tradición oral es una forma de literatura.#Correcto.}
+
+::S18-P20::Leer más rápido siempre mejora la comprensión.{FALSE#Incorrecto\: leer rápido no siempre mejora la comprensión.#Correcto\: lo importante es comprender; la velocidad se ajusta al texto.}

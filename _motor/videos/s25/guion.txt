@@ -1,0 +1,6 @@
+01|Toda palabra tiene una sílaba que suena más fuerte que las demás. Hoy aprenderás a encontrarla y a saber cuándo la palabra lleva tilde.
+02|El acento prosódico es la fuerza con que pronunciamos una sílaba, y toda palabra lo tiene. El acento ortográfico es la tilde escrita, y solo algunas palabras la llevan, según unas reglas.
+03|La palabra aguda tiene la fuerza en la última sílaba, como canción. La grave, en la penúltima, como árbol. Y la esdrújula, en la antepenúltima, como teléfono.
+04|Las agudas llevan tilde si terminan en ene, ese o vocal, como canción y café. Las graves llevan tilde si no terminan en ene, ese ni vocal, como árbol y lápiz. Y las esdrújulas siempre llevan tilde, como teléfono.
+05|Un mito común es creer que la tilde es solo un adorno. Falso. Puede cambiar el significado, como papa y papá, o el tiempo del verbo, como canto y cantó.
+06|Esta semana leerás las reglas, tildarás un texto en la guía y entregarás tu texto en PDF. Recuerda: separa en sílabas, ubica la fuerza y decide.

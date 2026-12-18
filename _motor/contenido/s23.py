@@ -1,0 +1,160 @@
+UNIDAD3 = 'Normativa ortográfica y proceso de redacción'
+COMP4 = 'Elabora diferentes tipos de textos, siguiendo la normativa del idioma, para los que selecciona la estructura adecuada a sus intenciones comunicativas.'
+IND43 = 'Aplica las normas de uso de: B, V, G, J, H, C, Z, S, R, RR, K, X, W, Y, Ll.'
+
+SEMANA = {
+ 'num': '23', 'unidad': 'III',
+ 'unidadNombre': UNIDAD3,
+ 'indicadorCorto': 'Indicador 4.3',
+ 'competencia': {'n': 'Competencia 4 · CNB', 't': COMP4},
+ 'indicador': {'n': 'Indicador de logro 4.3', 't': IND43},
+ 'seccion': {
+   'unidadCorta': 'B, V, G, J, H',
+   'titulo': 'Ortografía de las letras B, V, G, J y H',
+   'sub': 'Suenan igual, pero se escriben distinto. Aprende las reglas más útiles, sus excepciones frecuentes y practica con un dictado interactivo.',
+   'contenidos': 'Competencia 4 · Indicador 4.3. Normas de uso de B, V, G, J y H: reglas esenciales y excepciones frecuentes. Aplicación en párrafos propios.',
+   'sincronica': 'Sesión en vivo: dictado colectivo y corrección compartida.',
+   'evaluacion': 'Guía en PDF con el resultado de la práctica ortográfica (lista de cotejo). Valor en puntos por confirmar con la docente.',
+ },
+
+ 'video': {
+  'titulo': 'Letras que suenan igual',
+  'escenas': [
+   {'tipo': 'portada', 'titulo': 'Semana 23 · Cápsula audiovisual', 'sub': 'Ortografía: B, V, G, J y H',
+    'l1': 'Suenan igual,', 'l2': 'se escriben distinto', 'tag': 'B · V · G · J · H', 'emo': '🔤', 'bolas': 7,
+    'voz': 'Algunas letras suenan igual, pero se escriben distinto. Por eso a veces dudamos. Hoy aprenderás reglas sencillas para escribir con be, uve, ge, jota y hache.'},
+   {'tipo': 'tarjetas', 'titulo': 'Reglas para la B', 'sub': 'Algunas pistas útiles.',
+    'cards': [['⏪', 'Terminación aba', 'cantaba, jugaba,', 'y el verbo iba'], ['🧱', 'Grupos bl y br', 'blanco, hablar,', 'brazo, libro'], ['🔢', 'Prefijos', 'bi, bis, biz:', 'bisabuelo, bizcocho']],
+    'voz': 'Se escribe con be el pretérito imperfecto terminado en aba, como cantaba, jugaba, y el verbo iba. También las sílabas con bl y br, como blanco y brazo, y los prefijos bi, bis y biz, como bisabuelo y bizcocho.'},
+   {'tipo': 'tarjetas', 'titulo': 'Reglas para la V', 'sub': 'Otras pistas.',
+    'cards': [['🔙', 'Después de b, d, n', 'obvio, advertir,', 'envidia'], ['🕰️', 'Pretéritos', 'estuve, tuve,', 'anduve'], ['🏷️', 'Adjetivos', 'ivo, iva:', 'activo, nativa']],
+    'voz': 'Se escribe con uve después de be, de y ene, como en obvio, advertir y envidia. También el pretérito de estar, tener y andar: estuve, tuve y anduve. Y los adjetivos terminados en ivo o iva, como activo y nativa.'},
+   {'tipo': 'tarjetas', 'titulo': 'G, J y H', 'sub': 'Más pistas.',
+    'cards': [['🌍', 'Con G', 'geo, gen, gest,', 'verbos en ger y gir'], ['🧳', 'Con J', 'aje y eje:', 'viaje, hereje'], ['🅷', 'Con H', 'hie, hue, hui:', 'hielo, hueso, huir']],
+    'voz': 'Se escribe con ge las palabras con geo, gen o gest, y los verbos terminados en ger y gir, como proteger y dirigir. Con jota, las terminadas en aje y eje, como viaje. Y con hache, las que empiezan con hie, hue y hui, como hielo, hueso y huir.'},
+   {'tipo': 'mito', 'n': 1, 'titulo': 'Mito · Se escribe como suena', 'sub': 'En español hay letras mudas y sonidos repetidos.', 'emo': '🔊',
+    'mito': ['El español se escribe', 'tal como suena.'],
+    'evid': [['🤫', 'La hache es muda', 'y no suena.'], ['👯', 'Be y uve suenan igual', 'en español.']],
+    'voz': 'Un mito común es creer que el español se escribe tal como suena. Falso. La hache no suena, y la be y la uve suenan igual. Por eso necesitamos reglas.'},
+   {'tipo': 'cierre', 'titulo': 'Tu ruta de la semana', 'sub': 'Ahora, a practicar.',
+    'ruta': [['📄', 'Lectura: reglas y excepciones'], ['💻', 'Guía: párrafos con grafías'], ['🎮', 'Gimnasio: dictado interactivo']],
+    'frase': 'Duda, consulta y comprueba', 'emo': '🔤',
+    'voz': 'Esta semana leerás las reglas, escribirás un párrafo aplicándolas y practicarás en el gimnasio mental. Cuando dudes, consulta y comprueba.'},
+  ],
+  'fuentes': 'Real Academia Española y ASALE (2010). Ortografía de la lengua española; Diccionario de la lengua española (RAE); Ministerio de Educación de Guatemala (2019). Currículo Nacional Base. Ciclo Básico, Comunicación y Lenguaje L1.',
+ },
+
+ 'caso': {
+  'titulo': 'Reglas esenciales y excepciones frecuentes',
+  'sub': 'Una lectura para escribir con B, V, G, J y H sin dudar',
+  'gancho': 'Las reglas ortográficas ayudan, pero casi todas tienen excepciones. Aprende las más útiles y consulta el diccionario cuando dudes. (Según la Ortografía de la RAE.)',
+  'bloques': [
+   ['La letra B', '<p>Se escribe <b>b</b> en: la terminación <b>-aba</b> del pretérito imperfecto (cantaba, jugaba) y en <b>iba</b>; las sílabas <b>bl</b> y <b>br</b> (blando, brazo); las palabras que empiezan con <b>bu-, bus-, bur-</b> (buscar, burro); los prefijos <b>bi-, bis-, biz-</b> (bisabuelo); y las terminaciones <b>-bundo, -bunda</b> (vagabundo). Excepciones: «vudú», «vulgar».</p>'],
+   ['La letra V', '<p>Se escribe <b>v</b> después de <b>b, d, n</b> (obvio, adviento, envidia); en el pretérito de <b>estar, tener, andar</b> (estuve, tuve, anduve); en los adjetivos terminados en <b>-ivo, -iva</b> (activo, nativa; excepción: «lábil») y en <b>-ave, -eve</b> (suave, breve). También en los prefijos <b>vice-, villa-</b> y en las formas del verbo <b>ir</b> como «voy», «vamos».</p>'],
+   ['La letra G', '<p>La <b>g</b> suena como j ante <b>e, i</b>. Se escribe <b>g</b> en palabras con <b>geo-</b> (geografía), <b>gest-</b> (gestión), <b>gen-</b> (general, genio); en los verbos terminados en <b>-ger, -gir</b> (proteger, dirigir; excepciones: tejer, crujir); y en las terminaciones <b>-gente, -gencia</b> (inteligente). Excepción: «jengibre».</p>'],
+   ['La letra J', '<p>Se escribe <b>j</b> en las terminaciones <b>-aje, -eje</b> (viaje, hereje; excepciones: ambages); en los verbos terminados en <b>-jear</b> (hojear, canjear); y en los pretéritos de verbos con <b>j</b> en la raíz: «dijeron», «trajeron», «condujeron».</p>'],
+  ],
+  'bloques2': [
+   ['La letra H', '<p>La <b>h</b> es muda. Se escribe en las formas del verbo <b>haber</b> (he, has, había); al inicio de palabras con <b>hie-, hue-, hui-</b> (hielo, hueso, huir); en palabras que empiezan con <b>hum-</b> seguidas de vocal (humano, húmedo); en los prefijos <b>hidr-, hiper-, hipo-, homo-, hetero-</b> (hidrógeno, hipermercado); y en las interjecciones <b>ah, eh, oh, bah</b>.</p>'],
+   ['Cómo estudiar la ortografía', '<p>Lee mucho: la memoria visual ayuda. Anota las palabras que te cuestan en una lista personal. Aprende familias de palabras (hueso, óseo, osamenta). Consulta el diccionario cuando dudes y no te fíes solo del sonido.</p>'],
+   ['Errores frecuentes', '<p>Escribir «aver» por «a ver», «iva» por «iba», «jenio» por «genio», «ogar» por «hogar», «vamos» confundido con «bamos», o poner «h» en «ay» (interjección) cuando corresponde «hay» (verbo haber).</p>'],
+   ['Por qué importa en tu vida', '<p>Una buena ortografía muestra cuidado y credibilidad en una solicitud, un currículum o un correo. Es una habilidad que se entrena con práctica, no con memorizar listas enormes.</p>'],
+  ],
+  'linea': [['B', 'aba, bl, br, bi-'], ['V', 'después de b, d, n; estuve, tuve'], ['G y J', 'ger, gir; aje, eje'], ['H', 'hie, hue, hui; haber']],
+  'preguntas': [
+   'Escribe tres palabras con be y tres con uve, y di qué regla aplicaste.',
+   'Explica por qué «geografía» se escribe con ge y «viaje» con jota.',
+   'Corrige y justifica: «Aver si vamos a ir al oyo».',
+   'Anota cinco palabras que más te cuesta escribir y busca su grafía en el diccionario.'],
+  'fuentes': 'Ejemplos elaborados con fines didácticos. Marco teórico: RAE y ASALE (2010), Ortografía de la lengua española; RAE, Diccionario de la lengua española.',
+ },
+
+ 'guia': {
+  'titulo': 'Párrafos con grafías correctas',
+  'minProduccion': 60,
+  'activacion': {
+   'titulo': 'palabras que te hacen dudar',
+   'etiqueta': 'Saberes previos · ortografía',
+   'html': '<p>¿Se escribe «hacer» o «acer»? ¿«viaje» o «biaje»? Todos dudamos a veces. La [[ortografía|Conjunto de normas que regulan la escritura correcta de las palabras.]] se aprende con reglas, práctica y consulta del diccionario.</p>'
+           '<p>Hoy practicarás las grafías B, V, G, J y H en un párrafo y en un dictado interactivo.</p>',
+  },
+  'diag': {
+   'items': [
+    {'t': 'La hache en español no se pronuncia.', 'v': 'V', 'e': 'Es una letra muda.'},
+    {'t': 'Be y uve se pronuncian distinto en español.', 'v': 'F', 'e': 'Suenan igual.'},
+    {'t': 'Los verbos terminados en -ger y -gir se escriben con ge.', 'v': 'V', 'e': 'Proteger, dirigir; excepciones: tejer y crujir.'},
+    {'t': '«Aver» y «a ver» significan lo mismo.', 'v': 'F', 'e': '«A ver» es la expresión correcta.'}],
+   'pregunta': 'Antes de estudiar: ¿qué palabra te hace dudar siempre al escribir?'},
+  'modulos': [
+   {'tipo': 'tabla', 'titulo': 'Reglas y ejemplos', 'intro': 'Filtra por letra.',
+    'cols': ['Letra', 'Regla', 'Ejemplos', 'Excepciones'], 'filtroCol': 0,
+    'filas': [
+     ['B', 'Terminación -aba, y iba', 'cantaba, jugaba, iba', '—'],
+     ['B', 'Sílabas bl y br', 'blanco, brazo, hablar', '—'],
+     ['V', 'Después de b, d, n', 'obvio, adviento, envidia', '—'],
+     ['V', 'Pretérito de estar, tener, andar', 'estuve, tuve, anduve', '—'],
+     ['G', 'Verbos en -ger, -gir; geo-, gest-', 'proteger, dirigir, geografía', 'tejer, crujir'],
+     ['J', 'Terminaciones -aje, -eje', 'viaje, hereje', 'ambages'],
+     ['H', 'hie-, hue-, hui-; haber', 'hielo, hueso, huir, había', '—'],
+     ['H', 'Interjecciones', 'ah, eh, oh, bah', '—']]},
+   {'tipo': 'tarjetas', 'titulo': 'Cinco letras', 'intro': 'Toca cada tarjeta.',
+    'cards': [
+     {'n': 'B', 'ico': '🅱️', 'html': '<p>-aba, iba, bl, br, bi-, bis-, biz-.</p>'},
+     {'n': 'V', 'ico': '✌️', 'html': '<p>Después de b, d, n; estuve, tuve, anduve; -ivo, -iva.</p>'},
+     {'n': 'G', 'ico': '🌍', 'html': '<p>geo-, gest-, gen-, -ger, -gir.</p>'},
+     {'n': 'J', 'ico': '🧳', 'html': '<p>-aje, -eje, -jear, dijeron, trajeron.</p>'},
+     {'n': 'H', 'ico': '🤫', 'html': '<p>haber, hie-, hue-, hui-, hum-, hidr-, hiper-.</p>'}]},
+   {'tipo': 'lectura', 'titulo': 'Párrafo para corregir',
+    'html': '<p><i>Aver si el sábado bamos al oyo del río. El biaje es largo pero mi abuela icimos una merienda deliciosa. Nos dijeron que ay un ermoso paisaje.</i></p><p>Corrígelo. Versión posible: «A ver si el sábado vamos al hoyo del río. El viaje es largo, pero mi abuela hizo una merienda deliciosa. Nos dijeron que hay un hermoso paisaje».</p>'},
+   {'tipo': 'acordeon', 'titulo': 'Trucos para recordar', 'intro': 'Abre cada truco.',
+    'items': [
+     {'t': 'Familias de palabras', 'html': '<p>«Huevo» con hache: huevera, huevería. «Hueso»: óseo, osamenta.</p>'},
+     {'t': 'Consulta el diccionario', 'html': '<p>Busca la palabra y observa su escritura cuando dudes.</p>'},
+     {'t': 'Lista personal', 'html': '<p>Anota las palabras que más te cuestan y repásalas.</p>'}]},
+  ],
+  'glosario': [
+   ['Ortografía', 'Normas de la escritura correcta.'],
+   ['Grafía', 'Manera de escribir una letra o palabra.'],
+   ['Homófonas', 'Palabras que suenan igual y se escriben distinto.'],
+   ['Letra muda', 'Letra que se escribe, pero no se pronuncia.'],
+   ['Pretérito', 'Tiempo verbal que expresa acción pasada.'],
+   ['Prefijo', 'Parte que se añade al inicio de una palabra.'],
+   ['Excepción', 'Caso que no sigue la regla general.']],
+  'pausa': 'busca en el diccionario una palabra que te haga dudar y anótala con su regla.',
+  'practicaA': {'titulo': 'Actividad A · Elige la grafía correcta', 'intro': 'Lee cada frase y elige la opción bien escrita.', 'tipo': 'op',
+   'items': [
+    {'c': 'Elige la correcta:', 'o': ['Cantava', 'Cantaba', 'Cantáva', 'Kantaba'], 'k': 1, 'e': 'Terminación -aba.'},
+    {'c': 'Elige la correcta:', 'o': ['Estube', 'Estuve', 'Estuvé', 'Estuvbe'], 'k': 1, 'e': 'Pretérito de estar.'},
+    {'c': 'Elige la correcta:', 'o': ['Jeneral', 'General', 'Jenerál', 'Geneval'], 'k': 1, 'e': 'Gen- con ge.'},
+    {'c': 'Elige la correcta:', 'o': ['Biaje', 'Viaje', 'Viage', 'Biage'], 'k': 1, 'e': 'Terminación -aje, y viaje con uve.'},
+    {'c': 'Elige la correcta:', 'o': ['Ueso', 'Hueso', 'Huezo', 'Jueso'], 'k': 1, 'e': 'Hue- con hache.'},
+    {'c': 'Elige la oración correcta:', 'o': ['Aver si vienes', 'A ver si vienes', 'Haber si vienes', 'Ha ver si vienes'], 'k': 1, 'e': '«A ver» es correcta.'}]},
+  'practicaB': {'titulo': 'Gimnasio mental · Dictado interactivo', 'intro': 'Elige la letra que completa cada palabra.', 'tipo': 'clasif',
+   'categorias': ['B', 'V', 'G', 'J', 'H'],
+   'items': [
+    {'t': 'can_aba (cantaba)', 'k': 'B', 'e': 'Terminación -aba.'},
+    {'t': 'est_uve (estuve)', 'k': 'V', 'e': 'Pretérito de estar.'},
+    {'t': '_eneral (general)', 'k': 'G', 'e': 'Gen- con ge.'},
+    {'t': 'via_e (viaje)', 'k': 'J', 'e': 'Terminación -aje.'},
+    {'t': '_ospital (hospital)', 'k': 'H', 'e': 'Hosp- con hache.'},
+    {'t': 'o_vio (obvio)', 'k': 'V', 'e': 'Después de b va uve.'},
+    {'t': 'diri_ir (dirigir)', 'k': 'G', 'e': 'Verbos en -gir.'},
+    {'t': 'tra_eron (trajeron)', 'k': 'J', 'e': 'Pretérito de traer.'}]},
+  'produccion': [
+   'Párrafo corregido: reescribe el párrafo del módulo 3 con las grafías correctas y subraya cada letra cambiada.',
+   'Tu párrafo: escribe un párrafo de seis líneas sobre un viaje, un lugar o una persona, usando al menos cinco palabras con B, V, G, J o H, y explica la regla de cada una.',
+   'Gimnasio mental: anota tu puntaje en la Actividad B y escribe tres palabras que debes repasar.'],
+  'foro': {'intro': 'En el foro <b>Palabras traicioneras</b> compartirás una palabra que te hace dudar. Prepara aquí tu borrador:', 'pasos': ['Escribe la palabra correcta.', 'Explica la regla o truco.', 'Escribe una frase con ella.', 'Escribe al menos tres líneas.']},
+  'metas': ['Aplico reglas de B, V, G, J y H.', 'Reconozco excepciones frecuentes.', 'Consulto el diccionario cuando dudo.', 'Uso el gimnasio mental para practicar.'],
+ },
+
+ 'foro': {'titulo': 'Palabras traicioneras',
+  'pregunta': '¿Qué palabra con B, V, G, J o H te hace dudar más? Explica la regla o el truco para recordarla.',
+  'pasos': ['Escribe la palabra correcta.', 'Explica la regla o truco.', 'Escribe una frase con la palabra.'],
+  'extension': 'Tu aporte debe tener al menos 3 líneas.',
+  'despues': 'agrega un truco más para la palabra de un compañero.'},
+
+ 'evidencia': {'titulo': 'Evidencia Semana 23', 'puntos': 10, 'tipo': 'Guía y práctica ortográfica',
+  'producto': 'la guía en PDF con el párrafo corregido, tu párrafo propio con reglas justificadas y el resultado del gimnasio mental.',
+  'rubrica': [['Párrafo corregido', '3 pts', '2 pts', '0-1 pts'], ['Párrafo propio con grafías y reglas justificadas', '4 pts', '2-3 pts', '0-1 pts'], ['Resultado del gimnasio mental con reflexión', '2 pts', '1 pt', '0 pts'], ['Prácticas resueltas', '1 pt', '0.5 pts', '0 pts']]},
+}
